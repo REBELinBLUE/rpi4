@@ -1,6 +1,15 @@
 version: "3.1"
 
 services:
+  plex-meta-manager:
+    image: meisnate12/plex-meta-manager
+    container_name: plex-meta-manager
+    environment:
+      TZ: Europe/London
+    volumes:
+      - /var/media/plex-media-manager:/config
+    restart: unless-stopped
+
   plex:
     image: ghcr.io/linuxserver/plex
     container_name: plex
