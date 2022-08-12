@@ -8,8 +8,8 @@ services:
       TZ: Europe/London
       #PMM_RUN: "true"
     volumes:
-      - pmm/movies:/config/movies
-      - pmm/tvshows:/config/tvshows
+      - ./pmm/movies:/config/movies
+      - ./pmm/tvshows:/config/tvshows
       - /var/media/plex-meta-manager:/config
     restart: unless-stopped
 
