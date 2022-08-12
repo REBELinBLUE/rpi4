@@ -6,7 +6,11 @@ services:
     container_name: plex-meta-manager
     environment:
       TZ: Europe/London
+      #PMM_RUN: "true"
     volumes:
+      - pmm/movies:/config/movies
+      - pmm/tvshows:/config/      - pmm/tvshows:/config/movies
+
       - /var/media/plex-meta-manager:/config
     restart: unless-stopped
 

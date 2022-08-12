@@ -1,0 +1,62 @@
+collections:
+  #The Simpsons Top 100 Episodes:
+  #  collection_order: custom
+  #  collection_level: episode
+  #  sync_mode: sync
+  #  imdb_list:
+  #    url: https://www.imdb.com/search/title/?series=tt0096697&sort=user_rating,desc
+  #    limit: 100
+  #  sort_title: "*113"
+  #  summary: The top 100 Simpsons episodes by IMDb user rating
+
+  Battlestar Galactica:
+    collection_mode: hide_items
+    url_poster: https://theposterdb.com/api/assets/122190
+    tvdb_show:
+      - 73545   # Battlestar Galactica
+      - 85040   # Caprica
+      - 204781  # Blood and Chrome
+
+  Stargate:
+    collection_mode: hide_items
+    url_poster: https://theposterdb.com/api/assets/87163
+    tvdb_show:
+      - 72449   # Stargate: SG-1
+      - 70851   # Stargate: Atlantis
+      - 83237   # Stargate: Universe
+      - 339552  # Stargate: Origins
+
+  Brian Cox Documentaries:
+    collection_mode: hide_items
+    tvdb_show:
+      - 147071  # Wonders of the Solar System
+      - 230281  # Wonders of the Universe
+      - 253425  # Wonders of Life
+      - 286384  # Human Universe
+      - 313732  # Forces of Nature
+      - 411583  # Universe
+      - 364131  # The Planets
+      - 403449  # Brian Cox's Adventures in Space and Time
+
+  Charlie Brooker:
+    collection_mode: hide_items
+    tvdb_show:
+      - 79818   # Charlie Brooker's Screenwipe
+      - 86451   # Newswipe
+      - 103021  # You Have Been Watching
+      - 116651  # Charlie Brooker's Gameswipe
+      - 225251  # How TV Ruined Your Life
+      - 265369  # Charlie Brooker's Weekly Wipe
+
+  Marvel Cinematic Universe:
+    collection_mode: hide_items
+    url_poster: https://theposterdb.com/api/assets/37865
+    tvdb_show:
+      - 362392  # WandaVision
+      - 362496  # The Falcon and The Winter Soldier
+      - 362472  # Loki
+      - 367147  # What If…?
+      - 367146  # Hawkeye
+      - 368611  # Moonknight
+      - 368612  # Ms. Marvel
+      - 368613  # She-Hulk: Attorney at Law
