@@ -9,8 +9,7 @@ services:
       #PMM_RUN: "true"
     volumes:
       - pmm/movies:/config/movies
-      - pmm/tvshows:/config/
-      - pmm/tvshows:/config/movies
+      - pmm/tvshows:/config/tvshows
       - /var/media/plex-meta-manager:/config
     restart: unless-stopped
 
