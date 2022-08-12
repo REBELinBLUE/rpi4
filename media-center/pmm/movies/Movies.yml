@@ -91,7 +91,7 @@ collections:
     letterboxd_list: https://letterboxd.com/fantic/list/28-days-later/
     url_poster: https://theposterdb.com/api/assets/4963
 
-  300:
+  "300":
     template: { name: Series }
     letterboxd_list: https://letterboxd.com/fantic/list/300/
     url_poster: https://theposterdb.com/api/assets/51721
