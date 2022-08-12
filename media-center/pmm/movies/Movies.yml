@@ -4,18 +4,6 @@ templates:
     collection_order: release
     sort_title: <<collection_name>>
     sync_mode: sync
-  Set:
-    optional:
-      - collection
-      - movie
-      - list
-      - sort_prefix
-    collection_mode: hide_items
-    collection_order: release
-    sort_title: <<sort_prefix>> <<collection_name>>
-    sync_mode: sync
-    tmdb_collection_details: <<collection>>
-    url_poster: <<poster>>
 collections:
   Oscar Winners:
     imdb_list: https://www.imdb.com/search/title/?title_type=feature,documentary&groups=oscar_winner

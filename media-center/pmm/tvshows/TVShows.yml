@@ -17,15 +17,6 @@ collections:
       - 85040   # Caprica
       - 204781  # Blood and Chrome
 
-  Stargate:
-    collection_mode: hide_items
-    url_poster: https://theposterdb.com/api/assets/87163
-    tvdb_show:
-      - 72449   # Stargate: SG-1
-      - 70851   # Stargate: Atlantis
-      - 83237   # Stargate: Universe
-      - 339552  # Stargate: Origins
-
   Brian Cox Documentaries:
     collection_mode: hide_items
     tvdb_show:
@@ -60,3 +51,12 @@ collections:
       - 368611  # Moonknight
       - 368612  # Ms. Marvel
       - 368613  # She-Hulk: Attorney at Law
+
+  Stargate:
+    collection_mode: hide_items
+    url_poster: https://theposterdb.com/api/assets/87163
+    tvdb_show:
+      - 72449   # Stargate: SG-1
+      - 70851   # Stargate: Atlantis
+      - 83237   # Stargate: Universe
+      - 339552  # Stargate: Origins
