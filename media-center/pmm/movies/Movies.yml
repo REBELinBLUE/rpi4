@@ -346,7 +346,7 @@ collections:
   Sin City:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/donniedarko180/list/skyline/
+    letterboxd_list: https://letterboxd.com/fantic/list/sin-city/
     url_poster: https://theposterdb.com/api/assets/56199
 
   Sister Act:
