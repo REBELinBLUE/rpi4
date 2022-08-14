@@ -1,9 +1,14 @@
 templates:
   Series:
+    optional:
+      - list
     collection_mode: hide_items
     collection_order: release
     sort_title: <<collection_name>>
     sync_mode: sync
+    letterboxd_list: <<list>>
+    url_poster: <<poster>
+
 collections:
   Oscar Winners:
     imdb_list: https://www.imdb.com/search/title/?title_type=feature,documentary&groups=oscar_winner
@@ -15,519 +20,518 @@ collections:
   '28...':
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/28-days-later/
-    url_poster: https://theposterdb.com/api/assets/4963
+      list: https://letterboxd.com/fantic/list/28-days-later/
+      poster: https://theposterdb.com/api/assets/4963
 
   '300':
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/300/
-    url_poster: https://theposterdb.com/api/assets/51721
+      list: https://letterboxd.com/fantic/list/300/
+      poster: https://theposterdb.com/api/assets/51721
 
   Alien:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/darthwayne97/list/alien/
-    url_poster: https://theposterdb.com/api/assets/65949
+      list: https://letterboxd.com/darthwayne97/list/alien/
+      poster: https://theposterdb.com/api/assets/65949
 
   American Pie:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fiddeeb/list/american-pie-1/
-    url_poster: https://theposterdb.com/api/assets/951
+      list: https://letterboxd.com/fiddeeb/list/american-pie-1/
+      poster: https://theposterdb.com/api/assets/951
 
   Analyze This:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/moffitt/list/analyze-this/
-    url_poster: https://theposterdb.com/api/assets/166222
+      list: https://letterboxd.com/moffitt/list/analyze-this/
+      poster: https://theposterdb.com/api/assets/166222
 
   Anchorman:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/moffitt/list/anchorman/
-    url_poster: https://theposterdb.com/api/assets/17931
+      list: https://letterboxd.com/moffitt/list/anchorman/
+      poster: https://theposterdb.com/api/assets/17931
 
   Back to the Future:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/benjip091/list/back-to-the-future/
-    url_poster: https://theposterdb.com/api/assets/87588
+      list: https://letterboxd.com/benjip091/list/back-to-the-future/
+      poster: https://theposterdb.com/api/assets/87588
 
   Bad Boys:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/bad-boys/
-    url_poster: https://theposterdb.com/api/assets/26832
+      list: https://letterboxd.com/fantic/list/bad-boys/
+      poster: https://theposterdb.com/api/assets/26832
 
   Bad Neighbours:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/shaunb123/list/bad-neighbours/
-    url_poster: https://theposterdb.com/api/assets/4954
+      list: https://letterboxd.com/shaunb123/list/bad-neighbours/
+      poster: https://theposterdb.com/api/assets/4954
 
   Bill & Ted:
-    letterboxd_list: https://letterboxd.com/fantic/list/bill-ted/
     template:
       name: Series
-    url_poster: https://theposterdb.com/api/assets/98787
+      list: https://letterboxd.com/fantic/list/bill-ted/
+      poster: https://theposterdb.com/api/assets/98787
 
   Blade Runner:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/mailem/list/blade-runner/
-    url_poster: https://theposterdb.com/api/assets/10100
+      list: https://letterboxd.com/mailem/list/blade-runner/
+      poster: https://theposterdb.com/api/assets/10100
 
   Chronicles of Riddick:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/xdiaval/list/riddick/
-    url_poster: https://theposterdb.com/api/assets/169823
+      list: https://letterboxd.com/xdiaval/list/riddick/
+      poster: https://theposterdb.com/api/assets/169823
 
   Clint Eastwood's Iwo Jima:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/rishov_deb/list/iwo-jima/
-    url_poster: https://theposterdb.com/api/assets/44093
+      list: https://letterboxd.com/rishov_deb/list/iwo-jima/
+      poster: https://theposterdb.com/api/assets/44093
 
   Cloverfield:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/cam864/list/cloverfield/
-    url_poster: https://theposterdb.com/api/assets/34948
+      list: https://letterboxd.com/cam864/list/cloverfield/
+      poster: https://theposterdb.com/api/assets/34948
 
   Cornetto Trilogy:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/bohnsenvd/list/cornetto/
-    url_poster: https://theposterdb.com/api/assets/47532
+      list: https://letterboxd.com/bohnsenvd/list/cornetto/
+      poster: https://theposterdb.com/api/assets/47532
 
   Daddy's Home:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/daddys-home/
-    url_poster: https://theposterdb.com/api/assets/9318
+      list: https://letterboxd.com/fantic/list/daddys-home/
+      poster: https://theposterdb.com/api/assets/9318
 
-  Deadpool:
+  Deadpool: 
     template:
       name: Series
+      poster: https://theposterdb.com/api/assets/135778
     sort_title: X-Men Deadpool
-    tmdb_collection_details: 448150
-    url_poster: https://theposterdb.com/api/assets/135778
+    tmdb_collection_details: 448150 
 
   Despicable Me:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/mahriz/list/despicable-me/
-    url_poster: https://theposterdb.com/api/assets/22035
+      list: https://letterboxd.com/mahriz/list/despicable-me/
+      poster: https://theposterdb.com/api/assets/22035
 
   Die Hard:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/reelstonerviews/list/die-hard/
-    url_poster: https://theposterdb.com/api/assets/35982
+      list: https://letterboxd.com/reelstonerviews/list/die-hard/
+      poster: https://theposterdb.com/api/assets/35982
 
   Eastrail 117 Trilogy:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/hardeepsingh/list/eastrail-117-ranked/
-    url_poster: https://theposterdb.com/api/assets/171352
+      list: https://letterboxd.com/hardeepsingh/list/eastrail-117-ranked/
+      poster: https://theposterdb.com/api/assets/171352
 
   Frozen:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/sorinmocanu/list/frozen/
-    url_poster: https://theposterdb.com/api/assets/31981
+      list: https://letterboxd.com/sorinmocanu/list/frozen/
+      poster: https://theposterdb.com/api/assets/31981
 
   Ghostbusters:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/pete909/list/ghostbusters/
-    url_poster: https://theposterdb.com/api/assets/203163
+      list: https://letterboxd.com/pete909/list/ghostbusters/
+      poster: https://theposterdb.com/api/assets/203163
 
   Gremlins:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/gremlins/
-    url_poster: https://theposterdb.com/api/assets/102367
+      list: https://letterboxd.com/fantic/list/gremlins/
+      poster: https://theposterdb.com/api/assets/102367
 
   Hellboy:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/6rffths/list/hellboy/
-    url_poster: https://theposterdb.com/api/assets/11245
+      list: https://letterboxd.com/6rffths/list/hellboy/
+      poster: https://theposterdb.com/api/assets/11245
 
   Horrible Bosses:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/horrible-bosses/
-    url_poster: https://theposterdb.com/api/assets/23960
+      list: https://letterboxd.com/fantic/list/horrible-bosses/
+      poster: https://theposterdb.com/api/assets/23960
 
   Hot Tub Time Machine:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/hot-tub-time-machine-1/
-    url_poster: https://theposterdb.com/api/assets/68764
+      list: https://letterboxd.com/fantic/list/hot-tub-time-machine-1/
+      poster: https://theposterdb.com/api/assets/68764
 
   Huntsman:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/avinaash/list/huntsman/
-    url_poster: https://theposterdb.com/api/assets/52191
+      list: https://letterboxd.com/avinaash/list/huntsman/
+      poster: https://theposterdb.com/api/assets/52191
 
   Ice Age:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/ice-age/
-    url_poster: https://theposterdb.com/api/assets/136
+      list: https://letterboxd.com/fantic/list/ice-age/
+      poster: https://theposterdb.com/api/assets/136
 
   Indiana Jones:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/moonycoop75/list/indiana-jones/
-    url_poster: https://theposterdb.com/api/assets/53303
+      list: https://letterboxd.com/moonycoop75/list/indiana-jones/
+      poster: https://theposterdb.com/api/assets/53303
 
   Jason Bourne:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/darthwayne97/list/bourne/
-    url_poster: https://theposterdb.com/api/assets/5420
+      list: https://letterboxd.com/darthwayne97/list/bourne/
+      poster: https://theposterdb.com/api/assets/5420
 
   John Wick:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/john-wick/
-    url_poster: https://theposterdb.com/api/assets/10133
+      list: https://letterboxd.com/fantic/list/john-wick/
+      poster: https://theposterdb.com/api/assets/10133
 
   Johnny English:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/johnny-english/
-    url_poster: https://theposterdb.com/api/assets/73267
+      list: https://letterboxd.com/fantic/list/johnny-english/
+      poster: https://theposterdb.com/api/assets/73267
 
   Jump Street:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/angle_230/list/jump-street/
-    url_poster: https://theposterdb.com/api/assets/32498
+      list: https://letterboxd.com/angle_230/list/jump-street/
+      poster: https://theposterdb.com/api/assets/32498
 
   Jurassic Park:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/darthwayne97/list/jurassic-park/
-    url_poster: https://theposterdb.com/api/assets/45080
+      list: https://letterboxd.com/darthwayne97/list/jurassic-park/
+      poster: https://theposterdb.com/api/assets/45080
 
   Kick-Ass:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/kick-ass/
-    url_poster: https://theposterdb.com/api/assets/214141
+      list: https://letterboxd.com/fantic/list/kick-ass/
+      poster: https://theposterdb.com/api/assets/214141
 
   Kingsman:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/kingsman/
-    url_poster: https://theposterdb.com/api/assets/83074
+      list: https://letterboxd.com/fantic/list/kingsman/
+      poster: https://theposterdb.com/api/assets/83074
 
   Maze Runner:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/djesteban/list/maze-runner/
-    url_poster: https://theposterdb.com/api/assets/162562
+      list: https://letterboxd.com/djesteban/list/maze-runner/
+      poster: https://theposterdb.com/api/assets/162562
 
   Meet the Parents:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/meet-the-parents/
-    url_poster: https://theposterdb.com/api/assets/60815
+      list: https://letterboxd.com/fantic/list/meet-the-parents/
+      poster: https://theposterdb.com/api/assets/60815
 
   Men in Black:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/men-in-black/
-    url_poster: https://theposterdb.com/api/assets/103970
+      list: https://letterboxd.com/fantic/list/men-in-black/
+      poster: https://theposterdb.com/api/assets/103970
 
   Middle-Earth:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/iiosmo/list/lord-of-the-rings/
-    url_poster: https://theposterdb.com/api/assets/61357
+      list: https://letterboxd.com/iiosmo/list/lord-of-the-rings/
+      poster: https://theposterdb.com/api/assets/61357
 
   MonsterVerse:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/tripleholmes/list/monsterverse/
-    url_poster: https://theposterdb.com/api/assets/8258/view
+      list: https://letterboxd.com/tripleholmes/list/monsterverse/
+      poster: https://theposterdb.com/api/assets/8258/view
 
   Monsters, Inc:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/nolanboy10/list/monsters-inc/
-    url_poster: https://theposterdb.com/api/assets/29352
+      list: https://letterboxd.com/nolanboy10/list/monsters-inc/
+      poster: https://theposterdb.com/api/assets/29352
 
   Naked Gun:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/romulobrasil/list/naked-gun/
-    url_poster: https://theposterdb.com/api/assets/160868
+      list: https://letterboxd.com/romulobrasil/list/naked-gun/
+      poster: https://theposterdb.com/api/assets/160868
 
   National Treasure:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/moffitt1995/list/national-treasure/
-    url_poster: https://theposterdb.com/api/assets/9567
+      list: https://letterboxd.com/moffitt1995/list/national-treasure/
+      poster: https://theposterdb.com/api/assets/9567
 
   Night at the Museum:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/seamusmahoney/list/night-at-the-museum/
-    url_poster: https://theposterdb.com/api/assets/864
+      list: https://letterboxd.com/seamusmahoney/list/night-at-the-museum/
+      poster: https://theposterdb.com/api/assets/864
 
   Now You See Me:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/now-you-see-me/
-    url_poster: https://theposterdb.com/api/assets/2628
+      list: https://letterboxd.com/fantic/list/now-you-see-me/
+      poster: https://theposterdb.com/api/assets/2628
 
   Ocean's:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/kaardokoth/list/oceans/
-    url_poster: https://theposterdb.com/api/assets/228
+      list: https://letterboxd.com/kaardokoth/list/oceans/
+      poster: https://theposterdb.com/api/assets/228
 
   Pacific Rim:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/pacific-rim/
-    url_poster: https://theposterdb.com/api/assets/10219
+      list: https://letterboxd.com/fantic/list/pacific-rim/
+      poster: https://theposterdb.com/api/assets/10219
 
   Pirates of the Caribbean:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/lbjosh/list/pirates-of-the-caribbean/
-    url_poster: https://theposterdb.com/api/assets/9840
+      list: https://letterboxd.com/lbjosh/list/pirates-of-the-caribbean/
+      poster: https://theposterdb.com/api/assets/9840
 
   Planet of the Apes:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/pattybates_11/list/planet-of-the-apes/
-    url_poster: https://theposterdb.com/api/assets/14605
+      list: https://letterboxd.com/pattybates_11/list/planet-of-the-apes/
+      poster: https://theposterdb.com/api/assets/14605
 
   Police Academy:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/markwilson12/list/police-academy/
-    url_poster: https://theposterdb.com/api/assets/23964
+      list: https://letterboxd.com/markwilson12/list/police-academy/
+      poster: https://theposterdb.com/api/assets/23964
 
   RED:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/red/
-    url_poster: https://theposterdb.com/api/assets/7154
+      list: https://letterboxd.com/fantic/list/red/
+      poster: https://theposterdb.com/api/assets/7154
 
   Resident Evil:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/deneic/list/resident-evil/
-    url_poster: https://theposterdb.com/api/assets/53077
+      list: https://letterboxd.com/deneic/list/resident-evil/
+      poster: https://theposterdb.com/api/assets/53077
 
   Rush Hour:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/treblea/list/rush-hour/
-    url_poster: https://theposterdb.com/api/assets/13266
+      list: https://letterboxd.com/treblea/list/rush-hour/
+      poster: https://theposterdb.com/api/assets/13266
 
   Shrek:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/boston_/list/shrek/
-    url_poster: https://theposterdb.com/api/assets/27739
+      list: https://letterboxd.com/boston_/list/shrek/
+      poster: https://theposterdb.com/api/assets/27739
 
   Sin City:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/sin-city/
-    url_poster: https://theposterdb.com/api/assets/56199
+      list: https://letterboxd.com/fantic/list/sin-city/
+      poster: https://theposterdb.com/api/assets/56199
 
   Sister Act:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/sister-act/
-    url_poster: https://theposterdb.com/api/assets/18302
+      list: https://letterboxd.com/fantic/list/sister-act/
+      poster: https://theposterdb.com/api/assets/18302
 
   Skyline:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/donniedarko180/list/skyline/
-
-    url_poster: https://theposterdb.com/api/assets/124046
+      list: https://letterboxd.com/donniedarko180/list/skyline/
+      poster: https://theposterdb.com/api/assets/124046
 
   Sony's Spider-Man:
     template:
       name: Series
+      list: https://letterboxd.com/px890/list/spider-man-trilogy/
+      poster: https://theposterdb.com/api/assets/15828
     sort_title: Spider-Man
-    tmdb_collection_details: 556
-    url_poster: https://theposterdb.com/api/assets/15828
 
   Star Trek:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/cardergalluzzo/list/star-trek-kelvin/
-    url_poster: https://theposterdb.com/api/assets/61320
+      list: https://letterboxd.com/cardergalluzzo/list/star-trek-kelvin/
+      poster: https://theposterdb.com/api/assets/61320
 
   Star Wars:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/davidlsims/list/star-wars/
-    url_poster: https://theposterdb.com/api/assets/42784
+      list: https://letterboxd.com/davidlsims/list/star-wars/
+      poster: https://theposterdb.com/api/assets/42784
 
   Suicide Squad:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/rmluck/list/suicide-squad/
-    url_poster: https://theposterdb.com/api/assets/140747
+      list: https://letterboxd.com/rmluck/list/suicide-squad/
+      poster: https://theposterdb.com/api/assets/140747
 
   Super Troopers:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/lastminutepanic/list/super-troopers-films-ranked/
-    url_poster: https://theposterdb.com/api/assets/36802
+      list: https://letterboxd.com/lastminutepanic/list/super-troopers-films-ranked/
+      poster: https://theposterdb.com/api/assets/36802
 
   Ted:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/travisgriffitts/list/ted/
-    url_poster: https://theposterdb.com/api/assets/18286
+      list: https://letterboxd.com/travisgriffitts/list/ted/
+      poster: https://theposterdb.com/api/assets/18286
 
   Terminator:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/lou_redwood/list/terminator/
-    url_poster: https://theposterdb.com/api/assets/151291
+      list: https://letterboxd.com/lou_redwood/list/terminator/
+      poster: https://theposterdb.com/api/assets/151291
 
   The Amazing Spider-Man:
     template:
       name: Series
+      list: https://letterboxd.com/monezweminn17/list/amazing-spider-man/
+      poster: https://theposterdb.com/api/assets/40680
     sort_title: Amazing Spider-Man
-    tmdb_collection_details: 125574
-    url_poster: https://theposterdb.com/api/assets/40680
 
   The Chronicles of Narnia:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/princesssing/list/narnia/
+      list: https://letterboxd.com/princesssing/list/narnia/
+      poster: https://theposterdb.com/api/assets/82509
     sort_title: Chroncles of Narnia
-    url_poster: https://theposterdb.com/api/assets/82509
 
   The Dark Knight:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/jtpurdy1/list/dc/
+      list: https://letterboxd.com/jtpurdy1/list/dc/
+      poster: https://theposterdb.com/api/assets/22275
     sort_title: Dark Knight
-    url_poster: https://theposterdb.com/api/assets/22275
 
   The Hangover:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/dalarp/list/hangover/
+      list: https://letterboxd.com/dalarp/list/hangover/
+      poster: https://theposterdb.com/api/assets/945
     sort_title: Hangover
-    url_poster: https://theposterdb.com/api/assets/945
 
   The Hitman's Bodyguard:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/the-hitmans-bodyguard/
+      list: https://letterboxd.com/fantic/list/the-hitmans-bodyguard/
+      poster: https://theposterdb.com/api/assets/160629
     sort_title: Hitman's Bodyguard
-    url_poster: https://theposterdb.com/api/assets/160629
 
   The Hunger Games:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/johnthemoviemon/list/hunger-games/
+      list: https://letterboxd.com/johnthemoviemon/list/hunger-games/
+      poster: https://theposterdb.com/api/assets/18154
     sort_title: Hunger Games
-    url_poster: https://theposterdb.com/api/assets/18154
 
   The Incredibles:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/avinaash/list/incredibles/
+      list: https://letterboxd.com/avinaash/list/incredibles/
+      poster: https://theposterdb.com/api/assets/28676
     sort_title: Incredibles
-    url_poster: https://theposterdb.com/api/assets/28676
 
   The Lego Movie:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/the-lego-movie/
+      list: https://letterboxd.com/fantic/list/the-lego-movie/
+      poster: https://theposterdb.com/api/assets/99631
     sort_title: Lego Movie
-    url_poster: https://theposterdb.com/api/assets/99631
 
   The Matrix:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/mrmovieman_2007/list/matrix/
+      list: https://letterboxd.com/mrmovieman_2007/list/matrix/
+      poster: https://theposterdb.com/api/assets/12262
     sort_title: Matrix
-    url_poster: https://theposterdb.com/api/assets/12262
 
   The Mummy:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fiddeeb/list/the-mummy-1/
+      list: https://letterboxd.com/fiddeeb/list/the-mummy-1/
+      poster: https://theposterdb.com/api/assets/1041
     sort_title: Mummy
-    url_poster: https://theposterdb.com/api/assets/1041
 
   The X-Files:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/the-x-files/
+      list: https://letterboxd.com/fantic/list/the-x-files/
+      poster: https://theposterdb.com/api/assets/160391
     sort_title: X-Files
-    url_poster: https://theposterdb.com/api/assets/160391
 
   Tomb Raider:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/eduardopfeifer/list/tomb-raider/
-    url_poster: https://theposterdb.com/api/assets/116910
+      list: https://letterboxd.com/eduardopfeifer/list/tomb-raider/
+      poster: https://theposterdb.com/api/assets/116910
 
   Toy Story:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/davidlsims/list/toy-story/
-    url_poster: https://theposterdb.com/api/assets/34387
+      list: https://letterboxd.com/davidlsims/list/toy-story/
+      poster: https://theposterdb.com/api/assets/34387
 
   Venom:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/venom/
-    url_poster: https://theposterdb.com/api/assets/151303
+      list: https://letterboxd.com/fantic/list/venom/
+      poster: https://theposterdb.com/api/assets/151303
 
   Wolverine:
     template:
       name: Series
+      list: https://letterboxd.com/fantic/list/wolverine/
+      poster: https://theposterdb.com/api/assets/143893
     sort_title: X-Men Wolverine
-    tmdb_collection_details: 453993
-    url_poster: https://theposterdb.com/api/assets/143893
 
   Wreck-It Ralph:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/griffithstravis/list/wreck-it-ralph/
-    url_poster: https://theposterdb.com/api/assets/58016
+      list: https://letterboxd.com/griffithstravis/list/wreck-it-ralph/
+      poster: https://theposterdb.com/api/assets/58016
 
   X-Men:
     template:
       name: Series
+      list: https://letterboxd.com/the33r/list/x-men/
+      poster: https://theposterdb.com/api/assets/143883
     sort_title: X-Men
-    tmdb_collection_details: 748
-    url_poster: https://theposterdb.com/api/assets/143883
 
   Zombieland:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/zombieland/
-    url_poster: https://theposterdb.com/api/assets/36532
+      list: https://letterboxd.com/fantic/list/zombieland/
+      poster: https://theposterdb.com/api/assets/36532
 
   Zoolander:
     template:
       name: Series
-    letterboxd_list: https://letterboxd.com/fantic/list/zoolander/
-    url_poster: https://theposterdb.com/api/assets/5500
+      list: https://letterboxd.com/fantic/list/zoolander/
+      poster: https://theposterdb.com/api/assets/5500
