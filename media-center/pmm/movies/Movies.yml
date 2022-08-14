@@ -367,7 +367,7 @@ collections:
       name: Series
     sort_title: Spider-Man
     tmdb_collection_details: 556
-    url_poster: https://theposterdb.com/api/assets/171148
+    url_poster: https://theposterdb.com/api/assets/15828
 
   Star Trek:
     template:
