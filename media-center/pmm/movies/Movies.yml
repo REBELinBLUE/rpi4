@@ -35,6 +35,12 @@ collections:
       list: https://letterboxd.com/darthwayne97/list/alien/
       poster: https://theposterdb.com/api/assets/65949
 
+  Almighty:
+    template:
+      name: Series
+      list: https://letterboxd.com/fantic/list/almighty/
+      poster: https://theposterdb.com/api/assets/146050
+
   American Pie:
     template:
       name: Series
