@@ -526,7 +526,7 @@ collections:
   X-Men:
     template:
       name: Series
-      list: https://letterboxd.com/the33r/list/x-men/
+      list: https://letterboxd.com/ereh_/list/x-men/
       poster: https://theposterdb.com/api/assets/143883
     sort_title: X-Men
 
