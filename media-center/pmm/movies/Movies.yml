@@ -51,7 +51,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/moffitt/list/analyze-this/
-      poster: https://theposterdb.com/api/assets/166222
+      poster: https://theposterdb.com/api/assets/186196
 
   Anchorman:
     template:
