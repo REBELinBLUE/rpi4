@@ -7,7 +7,7 @@ templates:
     sort_title: <<sort_prefix>> <<collection_name>>
     sync_mode: sync
     letterboxd_list: <<list>>
-    url_poster: <<poster>
+    url_poster: <<poster>>
   Set:
     optional:
       - sort_prefix
