@@ -85,6 +85,9 @@ apt install -y nodejs gcc g++ python net-tools
 # Needed for Ecovac
 apt install -y build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
 
+# Needd to wake NAS
+apt install -y wakeonlan
+
 # Install Homebridge
 sudo npm install --location=global --unsafe-perm homebridge homebridge-config-ui-x
 sudo npm install --location=global homebridge-pihole homebridge-deebotecovacs homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio
@@ -101,3 +104,8 @@ ln -s $HOME/rpi4/shell/.bash_prompt $HOME/.bash_prompt
 ln -s $HOME/rpi4/shell/.profile $HOME/.profile
 ln -s $HOME/rpi4/shell/.bashrc $HOME/.bashrc
 ln -s $HOME/rpi4/shell/.dircolors $HOME/.dircolors
+
+# Create homebridge user, generate ssh-keygen, ssh to nas to add to known_hosts
+# Add homebridge user on nas, set authorized_keys, edit /etc/ssh/sshd_config and add to AllowedUsers
+# Add to /etc/sudoers 
+# homebridge ALL=(ALL) NOPASSWD: /sbin/poweroff, /sbin/reboot, /sbin/shutdown
