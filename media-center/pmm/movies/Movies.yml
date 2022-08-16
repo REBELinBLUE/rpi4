@@ -95,12 +95,6 @@ collections:
       list: https://letterboxd.com/xdiaval/list/riddick/
       poster: https://theposterdb.com/api/assets/169823
 
-  Clint Eastwood's Iwo Jima:
-    template:
-      name: Series
-      list: https://letterboxd.com/rishov_deb/list/iwo-jima/
-      poster: https://theposterdb.com/api/assets/44093
-
   Cloverfield:
     template:
       name: Series
@@ -117,7 +111,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/fantic/list/daddys-home/
-      poster: https://theposterdb.com/api/assets/9318
+      poster: https://theposterdb.com/api/assets/63902
 
   Deadpool: 
     template:
@@ -197,6 +191,12 @@ collections:
       name: Series
       list: https://letterboxd.com/moonycoop75/list/indiana-jones/
       poster: https://theposterdb.com/api/assets/53303
+
+  Iwo Jima:
+    template:
+      name: Series
+      list: https://letterboxd.com/rishov_deb/list/iwo-jima/
+      poster: https://theposterdb.com/api/assets/162320
 
   Jason Bourne:
     template:
@@ -286,7 +286,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/moffitt1995/list/national-treasure/
-      poster: https://theposterdb.com/api/assets/9567
+      poster: https://theposterdb.com/api/assets/217531
 
   Night at the Museum:
     template:
@@ -322,7 +322,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/pattybates_11/list/planet-of-the-apes/
-      poster: https://theposterdb.com/api/assets/14605
+      poster: https://theposterdb.com/api/assets/97354
 
   Police Academy:
     template:
