@@ -10,7 +10,7 @@ collections:
   #  summary: The top 100 Simpsons episodes by IMDb user rating
 
   Absolutely Fabulous:
-    collection_mode: show_items
+    collection_mode: hide
     sync_mode: sync
     tvdb_show:
       - 73314  # Absolutely Fabulous
