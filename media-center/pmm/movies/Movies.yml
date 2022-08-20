@@ -514,7 +514,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/fantic/list/wolverine/
-      poster: https://theposterdb.com/api/assets/143893
+      poster: https://theposterdb.com/api/assets/152048
     sort_title: X-Men Wolverine
 
   Wreck-It Ralph:
@@ -523,10 +523,10 @@ collections:
       list: https://letterboxd.com/griffithstravis/list/wreck-it-ralph/
       poster: https://theposterdb.com/api/assets/58016
 
-  X-Men:
+   X-Men:
     template:
       name: Series
-      list: https://letterboxd.com/ereh_/list/x-men/
+      list: https://letterboxd.com/michaelh28/list/x-men/
       poster: https://theposterdb.com/api/assets/143883
     sort_title: X-Men
 
