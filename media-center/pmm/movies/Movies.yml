@@ -30,6 +30,12 @@ collections:
     url_poster: https://theposterdb.com/api/assets/177921
     tmdb_movie: 372411
 
+  Spooks:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/130457
+    mdb_movie: 292040
+
   The Thick of It:
     collection_mode: hide
     sync_mode: sync
