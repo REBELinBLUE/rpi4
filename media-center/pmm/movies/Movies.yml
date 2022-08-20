@@ -30,11 +30,18 @@ collections:
     url_poster: https://theposterdb.com/api/assets/177921
     tmdb_movie: 372411
 
+  # Fixme: should this just be a special of the TV Show since it wasn't a cinema release?
+  Dead Like Me:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/102205
+    tmdb_movie: 14849
+
   Spooks:
     collection_mode: hide
     sync_mode: sync
     url_poster: https://theposterdb.com/api/assets/130457
-    mdb_movie: 292040
+    tmdb_movie: 292040
 
   The Thick of It:
     collection_mode: hide
