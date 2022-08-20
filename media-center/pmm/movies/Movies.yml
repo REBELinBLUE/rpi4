@@ -523,7 +523,7 @@ collections:
       list: https://letterboxd.com/griffithstravis/list/wreck-it-ralph/
       poster: https://theposterdb.com/api/assets/58016
 
-   X-Men:
+  X-Men:
     template:
       name: Series
       list: https://letterboxd.com/michaelh28/list/x-men/
