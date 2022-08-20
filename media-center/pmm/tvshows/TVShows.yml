@@ -1,4 +1,7 @@
 collections:
+  #######################
+  # Special Collections #
+  #######################
   #The Simpsons Top 100 Episodes:
   #  collection_order: custom
   #  collection_level: episode
@@ -9,12 +12,26 @@ collections:
   #  sort_title: "*113"
   #  summary: The top 100 Simpsons episodes by IMDb user rating
 
+  #####################
+  # Mixed Collections #
+  #####################
   Absolutely Fabulous:
     collection_mode: hide
     sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/177921
     tvdb_show:
       - 73314  # Absolutely Fabulous
 
+  The Thick of It:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/33805
+    tvdb_show:
+      - 79843  # The Thick of It
+
+  ############################
+  # TV Show only Collections #
+  ############################
   Battlestar Galactica:
     collection_mode: hide_items
     url_poster: https://theposterdb.com/api/assets/122190

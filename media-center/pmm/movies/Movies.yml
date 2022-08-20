@@ -11,6 +11,9 @@ templates:
     url_poster: <<poster>>
 
 collections:
+  #######################
+  # Special Collections #
+  #######################
   Oscar Winners:
     imdb_list: https://www.imdb.com/search/title/?title_type=feature,documentary&groups=oscar_winner
     smart_label: random
@@ -18,6 +21,24 @@ collections:
     summary: Oscar Winning Movies
     sync_mode: sync
 
+  #####################
+  # Mixed Collections #
+  #####################
+  Absolutely Fabulous:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/177921
+    tmdb_movie: 372411
+
+  The Thick of It:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/33805
+    tmdb_movie: 19833
+
+  ##########################
+  # Movie only Collections #
+  ##########################
   '28...':
     template:
       name: Series
@@ -29,11 +50,6 @@ collections:
       name: Series
       list: https://letterboxd.com/fantic/list/300/
       poster: https://theposterdb.com/api/assets/51721
-
-  Absolutely Fabulous:
-    collection_mode: hide
-    sync_mode: sync
-    tmdb_movie: 372411
 
   Alien:
     template:
