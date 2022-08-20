@@ -2,6 +2,7 @@ templates:
   Series:
     optional:
       - list
+      - poster
     collection_mode: hide_items
     collection_order: release
     sort_title: <<collection_name>>
@@ -28,6 +29,11 @@ collections:
       name: Series
       list: https://letterboxd.com/fantic/list/300/
       poster: https://theposterdb.com/api/assets/51721
+
+  Absolutely Fabulous:
+    collection_mode: show_items
+    sync_mode: sync
+    tmdb_movie: 372411
 
   Alien:
     template:

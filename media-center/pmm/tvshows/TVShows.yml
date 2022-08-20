@@ -9,6 +9,12 @@ collections:
   #  sort_title: "*113"
   #  summary: The top 100 Simpsons episodes by IMDb user rating
 
+  Absolutely Fabulous:
+    collection_mode: show_items
+    sync_mode: sync
+    tvdb_show:
+      - 73314
+
   Battlestar Galactica:
     collection_mode: hide_items
     url_poster: https://theposterdb.com/api/assets/122190
