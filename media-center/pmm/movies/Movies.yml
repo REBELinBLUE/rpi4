@@ -31,7 +31,7 @@ collections:
       poster: https://theposterdb.com/api/assets/51721
 
   Absolutely Fabulous:
-    collection_mode: show_items
+    collection_mode: hide
     sync_mode: sync
     tmdb_movie: 372411
 

@@ -13,7 +13,7 @@ collections:
     collection_mode: show_items
     sync_mode: sync
     tvdb_show:
-      - 73314
+      - 73314  # Absolutely Fabulous
 
   Battlestar Galactica:
     collection_mode: hide_items
