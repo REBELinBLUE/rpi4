@@ -29,6 +29,23 @@ collections:
     tvdb_show:
       - 78890  # Spooks
 
+  The Simpsons:
+    collection_mode: hide_items
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/247944
+    tvdb_show:
+      - 71663   # The Simpsons
+
+  Stargate:
+    collection_mode: hide_items
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/87163
+    tvdb_show:
+      - 72449   # Stargate: SG-1
+      - 70851   # Stargate: Atlantis
+      - 83237   # Stargate: Universe
+      - 339552  # Stargate: Origins
+
   The Thick of It:
     collection_mode: hide
     sync_mode: sync
@@ -82,12 +99,3 @@ collections:
       - 368612  # Ms. Marvel
       - 393201  # I Am Groot
       - 368613  # She-Hulk: Attorney at Law
-
-  Stargate:
-    collection_mode: hide_items
-    url_poster: https://theposterdb.com/api/assets/87163
-    tvdb_show:
-      - 72449   # Stargate: SG-1
-      - 70851   # Stargate: Atlantis
-      - 83237   # Stargate: Universe
-      - 339552  # Stargate: Origins

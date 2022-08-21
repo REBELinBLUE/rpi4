@@ -41,6 +41,12 @@ collections:
     url_poster: https://theposterdb.com/api/assets/87163
     tmdb_movie: 2164
 
+  The Simpsons:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/247944
+    tmdb_movie: 35
+
   The Thick of It:
     collection_mode: hide
     sync_mode: sync
