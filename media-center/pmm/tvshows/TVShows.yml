@@ -22,13 +22,6 @@ collections:
     tvdb_show:
       - 73314  # Absolutely Fabulous
 
-  Dead Like Me:
-    collection_mode: hide
-    sync_mode: sync
-    url_poster: https://theposterdb.com/api/assets/102205
-    tvdb_show:
-      - 72129  # Absolutely Fabulous
-
   Spooks:
     collection_mode: hide
     sync_mode: sync
