@@ -20,14 +20,14 @@ collections:
     sync_mode: sync
     url_poster: https://theposterdb.com/api/assets/177921
     tvdb_show:
-      - 73314  # Absolutely Fabulous
+      - 73314   # Absolutely Fabulous
 
   Spooks:
     collection_mode: hide
     sync_mode: sync
     url_poster: https://theposterdb.com/api/assets/130457
     tvdb_show:
-      - 78890  # Spooks
+      - 78890   # Spooks
 
   The Simpsons:
     collection_mode: hide
@@ -51,7 +51,14 @@ collections:
     sync_mode: sync
     url_poster: https://theposterdb.com/api/assets/33805
     tvdb_show:
-      - 79843  # The Thick of It
+      - 79843   # The Thick of It
+
+  Twin Peaks:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/139684
+    tvdb_show:
+      - 70533   # Twin Peaks
 
   Watchmen:
     collection_mode: hide

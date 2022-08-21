@@ -53,6 +53,12 @@ collections:
     url_poster: https://theposterdb.com/api/assets/33805
     tmdb_movie: 19833
 
+  Twin Peaks:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/139684
+    tmdb_movie: 1923
+
   Watchmen:
     collection_mode: hide
     sync_mode: sync
