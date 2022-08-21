@@ -36,6 +36,11 @@ collections:
     url_poster: https://theposterdb.com/api/assets/130457
     tmdb_movie: 292040
 
+  Stargate:
+    collection_mode: hide
+    url_poster: https://theposterdb.com/api/assets/87163
+    tmdb_movie: 2164
+
   The Thick of It:
     collection_mode: hide
     sync_mode: sync
