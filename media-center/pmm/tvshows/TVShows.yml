@@ -30,7 +30,7 @@ collections:
       - 78890  # Spooks
 
   The Simpsons:
-    collection_mode: hide_items
+    collection_mode: hide
     sync_mode: sync
     url_poster: https://theposterdb.com/api/assets/247944
     tvdb_show:
@@ -52,6 +52,13 @@ collections:
     url_poster: https://theposterdb.com/api/assets/33805
     tvdb_show:
       - 79843  # The Thick of It
+
+  Watchmen:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/221684
+    tvdb_show:
+      - 360733  # Watchmen
 
   ############################
   # TV Show only Collections #
