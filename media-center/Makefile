@@ -9,8 +9,6 @@ DB     := "/var/media/plex/Library/Application\ Support/Plex\ Media\ Server/Plug
 ## Starts the containers
 start:
 	docker-compose up -d --remove-orphans
-	docker-compose stop jackett
-	docker-compose stop transmission
 
 ## Stops the containers
 stop:
@@ -25,8 +23,6 @@ update:
 	docker-compose pull
 	docker-compose restart
 	docker image prune -a -f
-	docker-compose stop jackett
-	docker-compose stop transmission
 
 ## Starts the containers needed for torrents
 torrents:
