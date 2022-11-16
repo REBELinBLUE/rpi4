@@ -16,7 +16,8 @@ collections:
   #######################
   Oscar Winners:
     imdb_list: https://www.imdb.com/search/title/?title_type=feature,documentary&groups=oscar_winner
-    smart_label: random
+    smart_label:
+      sort_by: random
     sort_title: +01_<<collection_name>>
     summary: Oscar Winning Movies
     sync_mode: sync
