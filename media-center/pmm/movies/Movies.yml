@@ -529,7 +529,7 @@ collections:
       poster: https://theposterdb.com/api/assets/12262
     sort_title: Matrix
 
-   The Millenium Trilogy
+  The Millenium Trilogy
     template:
       name: Series
       list: https://letterboxd.com/theredsolo/list/millenium/
