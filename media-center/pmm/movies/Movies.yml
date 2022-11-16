@@ -164,12 +164,12 @@ collections:
       list: https://letterboxd.com/fantic/list/daddys-home/
       poster: https://theposterdb.com/api/assets/63902
 
-  Deadpool: 
+  Deadpool:
     template:
       name: Series
       poster: https://theposterdb.com/api/assets/135778
     sort_title: X-Men Deadpool
-    tmdb_collection_details: 448150 
+    tmdb_collection_details: 448150
 
   Despicable Me:
     template:
@@ -528,6 +528,13 @@ collections:
       list: https://letterboxd.com/mrmovieman_2007/list/matrix/
       poster: https://theposterdb.com/api/assets/12262
     sort_title: Matrix
+
+   The Millenium Trilogy
+    template:
+      name: Series
+      list: https://letterboxd.com/theredsolo/list/millenium/
+      poster: https://theposterdb.com/api/assets/31312
+    sort_title: Millenium
 
   The Mummy:
     template:
