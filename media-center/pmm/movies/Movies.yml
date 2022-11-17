@@ -238,6 +238,12 @@ collections:
       list: https://letterboxd.com/fantic/list/ice-age/
       poster: https://theposterdb.com/api/assets/136
 
+  Independence Day:
+    template:
+      name: Series
+      list: https://letterboxd.com/fantic/list/independence-day/
+      poster: https://theposterdb.com/api/assets/9454
+
   Indiana Jones:
     template:
       name: Series
