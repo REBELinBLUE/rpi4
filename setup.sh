@@ -13,7 +13,7 @@ curl -fsSL https://starship.rs/install.sh | sh
 mkdir -p ~/.config/fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
 mkdir -p ~/.config && touch ~/.config/starship.toml
-printf "[hostname]\ndisabled = true" >>  ~/.config/starship.toml
+printf "[hostname]\nformat = \"[\$hostname](\$style) in \"" > ~/.config/starship.toml
 
 curl -LJO https://github.com/r-darwish/topgrade/releases/download/v9.0.1/topgrade-v9.0.1-aarch64-unknown-linux-gnu.tar.gz
 tar zvxf topgrade-v9.0.1-aarch64-unknown-linux-gnu.tar.gz
