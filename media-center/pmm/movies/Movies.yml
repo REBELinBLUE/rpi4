@@ -243,7 +243,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/fantic/list/independence-day/
-      poster: https://theposterdb.com/api/assets/9454
+      poster: https://theposterdb.com/api/assets/5376
 
   Indiana Jones:
     template:
