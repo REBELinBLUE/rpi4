@@ -209,6 +209,12 @@ collections:
       list: https://letterboxd.com/fantic/list/gremlins/
       poster: https://theposterdb.com/api/assets/102367
 
+  Hannibal Lecter:
+    template:
+      name: Series
+      list: https://letterboxd.com/fiddeeb/list/hannibal-lecter/
+      poster: hhttps://theposterdb.com/api/assets/21369
+
   Hellboy:
     template:
       name: Series
