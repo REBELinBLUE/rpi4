@@ -32,16 +32,16 @@ sudo mv topgrade /usr/local/bin
 #
 
 mkdir /media/Media
-sudo echo "192.168.115.136:/mnt/md0/media /media/Media  nfs      ro,_netdev,auto,nouser,async    0       0" >> /etc/fstab
+sudo echo "192.168.115.136:/mnt/md0/media /media/Media  nfs      defaults    0       0" >> /etc/fstab
 mount /media/Media
 
 mkdir /media/Backup
-echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      ro,_netdev,auto,nouser,async    0       0" >> /etc/fstab
+echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      defaults    0       0" >> /etc/fstab
 mount /media/Backup
 
 echo "/media  /etc/auto.nfsdb  --timeout=180" >> /etc/auto.master
-echo "Media  -fstype=nfs,ro,soft,intr  192.168.115.136:/mnt/md0/media" >> /etc/auto.nfsdb
-echo "Backup  -fstype=nfs,ro,soft,intr  192.168.115.136:/mnt/md0/backup" >> /etc/auto.nfsdb
+echo "Media  -fstype=nfs,rw,soft,intr  192.168.115.136:/mnt/md0/media" >> /etc/auto.nfsdb
+echo "Backup  -fstype=nfs,rw,soft,intr  192.168.115.136:/mnt/md0/backup" >> /etc/auto.nfsdb
 
 sudo /etc/init.d/autofs start
 sudo systemctl enable autofs.service
