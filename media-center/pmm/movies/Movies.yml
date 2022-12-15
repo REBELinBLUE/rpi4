@@ -305,6 +305,12 @@ collections:
       list: https://letterboxd.com/fantic/list/kingsman/
       poster: https://theposterdb.com/api/assets/83074
 
+  Lethal Weapon:
+    template:
+      name: Series
+      list: https://letterboxd.com/fiddeeb/list/lethal-weapon/
+      poster: https://theposterdb.com/api/assets/91430
+
   Maze Runner:
     template:
       name: Series
@@ -528,6 +534,12 @@ collections:
       list: https://letterboxd.com/avinaash/list/incredibles/
       poster: https://theposterdb.com/api/assets/28676
     sort_title: Incredibles
+
+  The Karate Kid:
+    template:
+      name: Series
+      list: https://letterboxd.com/fantic/list/the-karate-kid/
+      poster: https://theposterdb.com/api/assets/143033y
 
   The Lego Movie:
     template:
