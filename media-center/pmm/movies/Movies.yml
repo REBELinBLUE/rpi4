@@ -419,6 +419,12 @@ collections:
       list: https://letterboxd.com/treblea/list/rush-hour/
       poster: https://theposterdb.com/api/assets/13266
 
+  Short Circuit:
+    template:
+      name: Series
+      list: https://letterboxd.com/chiusano/list/short-circuit/
+      poster: https://theposterdb.com/api/assets/142704
+
   Shrek:
     template:
       name: Series
