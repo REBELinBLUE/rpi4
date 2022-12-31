@@ -48,9 +48,6 @@ sudo systemctl enable autofs.service
 
 mkdir -p /var/media/{plex,sonarr,tautulli,jackett,transmission,torrents,watch}
 
-wget -O /var/media/tautulli/tautulli2trakt.sh https://raw.githubusercontent.com/Generator/tautulli2trakt/master/tautulli2trakt.sh
-chmod +x /var/media/tautulli/tautulli2trakt.sh
-
 #
 # Docker
 #
