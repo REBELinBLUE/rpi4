@@ -9,6 +9,7 @@ templates:
     sync_mode: sync
     smart_label: episode_added.desc
     url_poster: <<poster>>
+    test: true
 
 collections:
   Amazon Prime Video:
