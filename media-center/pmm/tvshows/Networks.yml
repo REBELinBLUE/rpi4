@@ -7,9 +7,7 @@ templates:
     sort_title: +2_<<collection_name>>
     collection_order: alpha
     sync_mode: sync
-    smart_label: episode_added.desc
     url_poster: <<poster>>
-    test: true
 
 collections:
   Amazon Prime Video:
