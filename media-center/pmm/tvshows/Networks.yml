@@ -1,0 +1,72 @@
+templates:
+  Network:
+    optional:
+      - network
+      - poster
+    tmdb_network: <<network>>
+    sort_title: +2_<<collection_name>>
+    collection_order: alpha
+    sync_mode: sync
+    smart_label: episode_added.desc
+    url_poster: <<poster>>
+
+collections:
+  Amazon Prime Video:
+    template:
+      name: Network
+      network: 1024
+      poster: https://theposterdb.com/api/assets/293682
+
+  Apple TV+:
+    template:
+      name: Network
+      network: 2552
+      poster: https://theposterdb.com/api/assets/220356
+
+  BBC:
+    template:
+      name: Network
+      network: 4
+      poster: https://theposterdb.com/api/assets/220349
+
+  Disney+:
+    template:
+      name: Network
+      network: "2739, 2919"
+      poster: https://theposterdb.com/api/assets/220353
+
+  Hulu:
+    template:
+      name: Network
+      network: 453
+      poster: https://theposterdb.com/api/assets/206163
+
+  HBO:
+    template:
+      name: Network
+      network: "49, 2593, 3186, 3308"
+      poster: https://theposterdb.com/api/assets/113186
+
+  NBC:
+    template:
+      name: Network
+      network: 6
+      poster: https://theposterdb.com/api/assets/220364
+
+  Netflix:
+    template:
+      name: Network
+      network: 213
+      poster: https://theposterdb.com/api/assets/220354
+
+  Showtime:
+    template:
+      name: Network
+      network: 67
+      poster: https://theposterdb.com/api/assets/220378
+
+  SyFy:
+    template:
+      name: Network
+      network: "77, 3701"
+      poster: https://theposterdb.com/api/assets/193549

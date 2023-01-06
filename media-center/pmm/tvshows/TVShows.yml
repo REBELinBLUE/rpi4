@@ -22,6 +22,20 @@ collections:
     tvdb_show:
       - 73314   # Absolutely Fabulous
 
+  Marvel Cinematic Universe:
+    collection_mode: hide_items
+    url_poster: https://theposterdb.com/api/assets/37865
+    tvdb_show:
+      - 362392  # WandaVision
+      - 362496  # The Falcon and The Winter Soldier
+      - 362472  # Loki
+      - 367147  # What If…?
+      - 367146  # Hawkeye
+      - 368611  # Moonknight
+      - 368612  # Ms. Marvel
+      - 393201  # I Am Groot
+      - 368613  # She-Hulk: Attorney at Law
+
   Spooks:
     collection_mode: hide
     sync_mode: sync
@@ -99,17 +113,3 @@ collections:
       - 116651  # Charlie Brooker's Gameswipe
       - 225251  # How TV Ruined Your Life
       - 265369  # Charlie Brooker's Weekly Wipe
-
-  Marvel Cinematic Universe:
-    collection_mode: hide_items
-    url_poster: https://theposterdb.com/api/assets/37865
-    tvdb_show:
-      - 362392  # WandaVision
-      - 362496  # The Falcon and The Winter Soldier
-      - 362472  # Loki
-      - 367147  # What If…?
-      - 367146  # Hawkeye
-      - 368611  # Moonknight
-      - 368612  # Ms. Marvel
-      - 393201  # I Am Groot
-      - 368613  # She-Hulk: Attorney at Law
