@@ -3,6 +3,7 @@ templates:
     optional:
       - network
       - poster
+    collection_mode: hide
     tmdb_network: <<network>>
     sort_title: ++++<<collection_name>>
     collection_order: alpha
