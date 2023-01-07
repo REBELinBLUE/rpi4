@@ -13,6 +13,7 @@ services:
     volumes:
       - ./pmm/movies:/config/movies
       - ./pmm/tvshows:/config/tvshows
+      - ./pmm/overlays:/config/overlays
       - /var/media/plex-meta-manager:/config
     restart: unless-stopped
 
