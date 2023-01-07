@@ -4,7 +4,7 @@ templates:
       - network
       - poster
     tmdb_network: <<network>>
-    sort_title: +2_<<collection_name>>
+    sort_title: ++++<<collection_name>>
     collection_order: alpha
     sync_mode: sync
     url_poster: <<poster>>
@@ -14,7 +14,7 @@ collections:
     template:
       name: Network
       network: 1024
-      poster: https://theposterdb.com/api/assets/293682
+      poster: https://theposterdb.com/api/assets/78265
 
   Apple TV+:
     template:
@@ -38,7 +38,7 @@ collections:
     template:
       name: Network
       network: 453
-      poster: https://theposterdb.com/api/assets/206163
+      poster: https://theposterdb.com/api/assets/220348
 
   HBO:
     template:
