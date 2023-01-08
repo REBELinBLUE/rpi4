@@ -11,17 +11,17 @@ templates:
     url_poster: <<poster>>
 
 collections:
-  20th Century:
-    template:
-      name: Network
-      network: 1556
-      poster: https://theposterdb.com/api/assets/184701
+  # 20th Century:
+  #   template:
+  #     name: Network
+  #     network: 1556
+  #     poster: https://theposterdb.com/api/assets/184701
 
-  ABC:
-    template:
-      name: Network
-      network: 2
-      poster: https://theposterdb.com/api/assets/220358
+  # ABC:
+  #   template:
+  #     name: Network
+  #     network: 2
+  #     poster: https://theposterdb.com/api/assets/220358
 
   Amazon Prime Video:
     template:
