@@ -11,6 +11,7 @@ apt install -u apt-transport-https ca-certificates software-properties-common ma
 chsh -s /usr/bin/fish
 curl -fsSL https://starship.rs/install.sh | sh
 mkdir -p ~/.config/fish
+echo "export QUOTING_STYLE=literal" >> ~/.config/fish/config.fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
 mkdir -p ~/.config && ln -s $HOME/rpi4/shell/starship.toml $HOME/.config/starship.toml
 

@@ -7,6 +7,7 @@ sudo apt autoremove
 chsh -s /usr/bin/fish
 mkdir -p ~/.config/fish
 curl -fsSL https://starship.rs/install.sh | sh
+echo "export QUOTING_STYLE=literal" >  ~/.config/fish/config.fish
 echo "starship init fish | source" >  ~/.config/fish/config.fish
 mkdir -p ~/.config && touch ~/.config/starship.toml
 printf "[hostname]\nformat = \"[\$hostname](\$style) in \"" >  ~/.config/starship.toml
