@@ -17,6 +17,12 @@ collections:
       network: 1556
       poster: https://theposterdb.com/api/assets/184701
 
+  ABC:
+    template:
+      name: Network
+      network: 2
+      poster: https://theposterdb.com/api/assets/220358
+
   Amazon Prime Video:
     template:
       name: Network
