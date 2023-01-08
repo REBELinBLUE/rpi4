@@ -477,7 +477,7 @@ collections:
   Suicide Squad:
     template:
       name: Series
-      list: https://letterboxd.com/rmluck/list/suicide-squad/
+      list: https://letterboxd.com/fantic/list/suicide-squad/
       poster: https://theposterdb.com/api/assets/140747
 
   Super Troopers:
