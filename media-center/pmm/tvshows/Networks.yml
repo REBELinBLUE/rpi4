@@ -11,6 +11,12 @@ templates:
     url_poster: <<poster>>
 
 collections:
+  20th Century:
+    template:
+      name: Network
+      network: 1556
+      poster: https://theposterdb.com/api/assets/184701
+
   Amazon Prime Video:
     template:
       name: Network
@@ -26,7 +32,12 @@ collections:
   BBC:
     template:
       name: Network
-      network: "4, 332, 3, 100, 1155"
+      network:
+        - 4 # BBC One
+        - 332 # BBC Two
+        - 3 # BBC Three
+        - 100 # BBC Four
+        - 1155 # iPlayer
       poster: https://theposterdb.com/api/assets/220349
 
   Channel 4:
@@ -38,7 +49,7 @@ collections:
   Disney+:
     template:
       name: Network
-      network: "2739, 2919"
+      network: 2739
       poster: https://theposterdb.com/api/assets/220353
 
   Hulu:
@@ -50,13 +61,20 @@ collections:
   HBO:
     template:
       name: Network
-      network: "49, 2593, 3186, 3308"
+      network:
+        - 49 # HBO
+        - 2593 # HBO Family
+        - 3186 # HBO Max
       poster: https://theposterdb.com/api/assets/220366
 
   ITV:
     template:
       name: Network
-      network: "9, 149, 261, 590"
+      network:
+        - 9 # ITV,
+        - 149 # ITV 2
+        - 590 # ITV 3
+        - 261 # ITV 4
       poster: https://theposterdb.com/api/assets/264997
 
   NBC:
@@ -80,5 +98,5 @@ collections:
   SyFy:
     template:
       name: Network
-      network: "77, 3701"
+      network: 77
       poster: https://theposterdb.com/api/assets/193549
