@@ -1,14 +1,13 @@
 overlays:
   status:
-    overlay:
-      name: status
-      pmm: status
-      template_variables:
-        font_size: 75
-        #font: config/fonts/Juventus-Fans-Bold.ttf
-        back_color: "#262626" # darker
-        back_width: 1920
-        back_height: 125
-        horizontal_align: center
-        vertical_align: top
-        vertical_offset: 0
+    name: status
+    pmm: status
+    template_variables:
+      font_size: 75
+      #font: config/fonts/Juventus-Fans-Bold.ttf
+      back_color: "#262626" # darker
+      back_width: 1920
+      back_height: 125
+      horizontal_align: center
+      vertical_align: top
+      vertical_offset: 0
