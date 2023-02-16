@@ -49,6 +49,13 @@ collections:
       poster: https://theposterdb.com/api/assets/114054
       sort_prefix: MCU
 
+  Black Panther:
+    template:
+      name: Set
+      collection: 529892
+      poster: https://theposterdb.com/api/assets/282450
+      sort_prefix: MCU
+
   Captain America:
     template:
       name: Set
