@@ -32,6 +32,12 @@ collections:
     url_poster: https://theposterdb.com/api/assets/177921
     tmdb_movie: 372411
 
+  Luther:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/123970
+    tmdb_movie: 722149
+
   Spooks:
     collection_mode: hide
     sync_mode: sync
