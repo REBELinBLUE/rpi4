@@ -69,7 +69,6 @@ services:
       - /var/media/tautulli:/config
       - "/var/media/plex/Library/Application Support/Plex Media Server/Logs:/logs"
     environment:
-      DOCKER_MODS: "" # Forces cURL to be installed so that tautulli2trakt.sh can run
       PUID: "1000"
       PGID: "1000"
       TZ: Europe/London
