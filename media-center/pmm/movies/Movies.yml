@@ -275,6 +275,12 @@ collections:
       list: https://letterboxd.com/rishov_deb/list/iwo-jima/
       poster: https://theposterdb.com/api/assets/162320
 
+  Jumanji:
+    template:
+      name: Series
+      list: https://letterboxd.com/film/jumanji-level-one/
+      poster: https://theposterdb.com/api/assets/54112
+
   Jason Bourne:
     template:
       name: Series
