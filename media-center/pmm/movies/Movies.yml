@@ -278,7 +278,7 @@ collections:
   Jumanji:
     template:
       name: Series
-      list: https://letterboxd.com/film/jumanji-level-one/
+      list: https://letterboxd.com/jhoncarpi/list/jumanji/
       poster: https://theposterdb.com/api/assets/54112
 
   Jason Bourne:
