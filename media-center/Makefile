@@ -4,6 +4,7 @@
 GREEN  := $(shell tput -Txterm setaf 2)
 YELLOW := $(shell tput -Txterm setaf 3)
 RESET  := $(shell tput -Txterm sgr0)
+DB     := "plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db"
 
 ## Starts the containers
 start:
@@ -29,7 +30,16 @@ torrents:
 
 ## Cleanup the names of episodes
 cleanup:
-	./cleanup.sh
+	# FIXME: This is not working
+	$(MAKE) stop
+	cp -f "/var/media/${DB}" "/var/media/${DB}.backup"
+	docker-compose up -d plex
+	#docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "DROP index 'index_title_sort_naturalsort'"
+	#docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "DELETE from schema_migrations where version='20180501000000'"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "UPDATE metadata_items SET title = replace(title, '(1)', '(Part 1)'), title_sort = replace(title_sort, '(1)', '(Part 1)') WHERE metadata_type = 4;"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "UPDATE metadata_items SET title = replace(title, '(2)', '(Part 2)'), title_sort = replace(title_sort, '(2)', '(Part 2)') WHERE metadata_type = 4;"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "UPDATE metadata_items SET title = replace(title, '(3)', '(Part 3)'), title_sort = replace(title_sort, '(3)', '(Part 3)') WHERE metadata_type = 4;"
+	$(MAKE) start
 
 ## Backup the data to the NAS
 backup:
