@@ -4,7 +4,7 @@
 GREEN  := $(shell tput -Txterm setaf 2)
 YELLOW := $(shell tput -Txterm setaf 3)
 RESET  := $(shell tput -Txterm sgr0)
-DB     := "/var/media/plex/Library/Application\ Support/Plex\ Media\ Server/Plug-in\ Support/Databases/com.plexapp.plugins.library.db"
+DB     := "plex/Library/Application\ Support/Plex\ Media\ Server/Plug-in\ Support/Databases/com.plexapp.plugins.library.db"
 
 ## Starts the containers
 start:
@@ -31,12 +31,12 @@ torrents:
 ## Cleanup the names of episodes
 cleanup:
 	$(MAKE) stop
-	cp -f "${DB}" "${DB}.backup"
-	sqlite3 "${DB}" "DROP index 'index_title_sort_naturalsort'"
-	sqlite3 "${DB}" "DELETE from schema_migrations where version='20180501000000'"
-	sqlite3 "${DB}" "UPDATE metadata_items SET title = replace(title, '(1)', '(Part 1)'), title_sort = replace(title_sort, '(1)', '(Part 1)') WHERE metadata_type = 4;"
-	sqlite3 "${DB}" "UPDATE metadata_items SET title = replace(title, '(2)', '(Part 2)'), title_sort = replace(title_sort, '(2)', '(Part 2)') WHERE metadata_type = 4;"
-	sqlite3 "${DB}" "UPDATE metadata_items SET title = replace(title, '(3)', '(Part 3)'), title_sort = replace(title_sort, '(3)', '(Part 3)') WHERE metadata_type = 4;"
+	cp -f "/var/media/${DB}" "/var/media/${DB}.backup"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "DROP index 'index_title_sort_naturalsort'"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "DELETE from schema_migrations where version='20180501000000'"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "UPDATE metadata_items SET title = replace(title, '(1)', '(Part 1)'), title_sort = replace(title_sort, '(1)', '(Part 1)') WHERE metadata_type = 4;"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "UPDATE metadata_items SET title = replace(title, '(2)', '(Part 2)'), title_sort = replace(title_sort, '(2)', '(Part 2)') WHERE metadata_type = 4;"
+	docker-compose exec plex "/usr/lib/plexmediaserver/Plex\ SQLite" "/config/${DB}" "UPDATE metadata_items SET title = replace(title, '(3)', '(Part 3)'), title_sort = replace(title_sort, '(3)', '(Part 3)') WHERE metadata_type = 4;"
 	$(MAKE) start
 
 ## Backup the data to the NAS
