@@ -2,18 +2,19 @@ mkdir ~/.ssh
 nano ~/.ssh/authorized_keys
 sudo apt update
 sudo apt upgrade -y
-sudo apt install -y apt-transport-https ca-certificates software-properties-common make fish
+sudo apt install -y apt-transport-https autofs ca-certificates wget software-properties-common make fish haveged
 sudo apt autoremove
 chsh -s /usr/bin/fish
 mkdir -p ~/.config/fish
 curl -fsSL https://starship.rs/install.sh | sh
-echo "export QUOTING_STYLE=literal" >  ~/.config/fish/config.fish
-echo "starship init fish | source" >  ~/.config/fish/config.fish
+echo "fish_add_path -p ~/.local/bin" >  ~/.config/fish/config.fish
+echo "export QUOTING_STYLE=literal" >>  ~/.config/fish/config.fish
+echo "starship init fish | source" >>  ~/.config/fish/config.fish
 mkdir -p ~/.config && touch ~/.config/starship.toml
 printf "[hostname]\nformat = \"[\$hostname](\$style) in \"" >  ~/.config/starship.toml
-curl -LJO https://github.com/r-darwish/topgrade/releases/download/v9.0.1/topgrade-v9.0.1-armv7-unknown-linux-gnueabihf.tar.gz
-tar zxvf topgrade-v9.0.1-armv7-unknown-linux-gnueabihf.tar.gz
-rm -f opgrade-v9.0.1-armv7-unknown-linux-gnueabihf.tar.gz
+curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v11.0.2/topgrade-v11.0.2-aarch64-unknown-linux-gnu.tar.gz
+tar zvxf topgrade-v11.0.2-aarch64-unknown-linux-gnu.tar.gz
+rm -f topgrade-v11.0.2-aarch64-unknown-linux-gnu.tar.gz
 sudo mv topgrade /usr/local/bin
 mkdir /media/Backup
 echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      defaults    0       0" >> /etc/fstab
@@ -23,15 +24,6 @@ nano $HOME/.bash_prompt
 nano $HOME/.profile
 nano $HOME/.bashrc
 nano $HOME/.dircolors
-nano ~/.config/fish/config.fish
-sudo apt install haveged openjdk-11-jre-headless -y
-sudo apt-mark hold openjdk-11-jre-headless
-sudo raspi-config
-echo 'deb http://www.ui.com/downloads/unifi/debian stable ubiquiti' | sudo tee /etc/apt/sources.list.d/100-ubnt-unifi.list
-echo 'deb http://archive.raspbian.org/raspbian stretch main contrib non-free rpi' | sudo tee /etc/apt/sources.list.d/raspbian_stretch_for_mongodb.list
-sudo wget -O /etc/apt/trusted.gpg.d/unifi-repo.gpg https://dl.ubnt.com/unifi/unifi-repo.gpg
-sudo apt update
-sudo apt install unifi -y
-sudo systemctl stop mongodb
-sudo systemctl disable mongodb
-sudo reboot
+wget https://get.glennr.nl/unifi/install/install_latest/unifi-latest.sh
+chmod +x unifi-latest.sh
+sudo ./unifi-latest.sh

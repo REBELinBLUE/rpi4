@@ -15,9 +15,9 @@ echo "export QUOTING_STYLE=literal" >> ~/.config/fish/config.fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
 mkdir -p ~/.config && ln -s $HOME/rpi4/shell/starship.toml $HOME/.config/starship.toml
 
-curl -LJO https://github.com/r-darwish/topgrade/releases/download/v9.0.1/topgrade-v9.0.1-aarch64-unknown-linux-gnu.tar.gz
-tar zvxf topgrade-v9.0.1-aarch64-unknown-linux-gnu.tar.gz
-rm -f topgrade-v9.0.1-aarch64-unknown-linux-gnu.tar.gz
+curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v11.0.2/topgrade-v11.0.2-aarch64-unknown-linux-gnu.tar.gz
+tar zvxf topgrade-v11.0.2-aarch64-unknown-linux-gnu.tar.gz
+rm -f topgrade-v11.0.2-aarch64-unknown-linux-gnu.tar.gz
 sudo mv topgrade /usr/local/bin
 
 #
