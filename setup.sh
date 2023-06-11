@@ -94,7 +94,7 @@ apt install -y wakeonlan
 
 # Install Homebridge
 sudo npm install --location=global --unsafe-perm homebridge homebridge-config-ui-x
-sudo npm install --location=global homebridge-pihole homebridge-deebotecovacs homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio
+sudo npm install --location=global homebridge-pihole homebridge-deebotecovacs homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio homebridge-broadlink-rm
 sudo hb-service install --user homebridge
 
 # edit homebridge-sony-audio/dist/discoverer.js, add explicitSocketBind: true to node_ssdp_1.Client()
