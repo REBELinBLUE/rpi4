@@ -443,6 +443,12 @@ collections:
       list: https://letterboxd.com/chiusano/list/short-circuit/
       poster: https://theposterdb.com/api/assets/142704
 
+  Shazam!:
+    template:
+      name: Series
+      list: https://letterboxd.com/kadirliva/list/shazam/
+      poster: https://theposterdb.com/api/assets/335893
+
   Shrek:
     template:
       name: Series
