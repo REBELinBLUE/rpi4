@@ -42,6 +42,7 @@ collections:
       - 368612  # Ms. Marvel
       - 393201  # I Am Groot
       - 368613  # She-Hulk: Attorney at Law
+      - 393203  # Secret Invasion
 
   Spooks:
     collection_mode: hide
