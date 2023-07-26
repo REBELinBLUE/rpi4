@@ -88,6 +88,12 @@ collections:
       list: https://letterboxd.com/fantic/list/300/
       poster: https://theposterdb.com/api/assets/51721
 
+  A Quiet Place:
+    template:
+      name: Series
+      list: https://letterboxd.com/fantic/list/a-quiet-place/
+      poster: https://theposterdb.com/api/assets/38787
+
   Alien:
     template:
       name: Series
