@@ -546,7 +546,7 @@ collections:
   The Hangover:
     template:
       name: Series
-      list: https://letterboxd.com/dalarp/list/hangover/
+      list: https://letterboxd.com/fantic/list/the-hangover/
       poster: https://theposterdb.com/api/assets/945
     sort_title: Hangover
 
