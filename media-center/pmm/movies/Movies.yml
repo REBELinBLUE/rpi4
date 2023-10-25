@@ -422,7 +422,7 @@ collections:
   Police Academy:
     template:
       name: Series
-      list: https://letterboxd.com/markwilson12/list/police-academy/
+      list: https://letterboxd.com/cultpopcult/list/police-academy/
       poster: https://theposterdb.com/api/assets/23964
 
   RED:
