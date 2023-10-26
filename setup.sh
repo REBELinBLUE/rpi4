@@ -83,8 +83,11 @@ sed -i 's/^UsePAM yes/UsePAM no/g' /etc/ssh/sshd_config
 #
 
 # NodeJS
-curl -sL https://deb.nodesource.com/setup_16.x | bash -
-apt install -y nodejs gcc g++ python net-tools
+apt install -y gnupg
+mkdir -p /etc/apt/keyrings
+echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_18.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
+apt update
+apt install -y nodejs gcc g++ python net-tools 
 
 # Needed for Ecovac
 apt install -y build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
