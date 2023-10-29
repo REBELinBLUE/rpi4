@@ -44,6 +44,18 @@ services:
       - default
       - gateway
 
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    container_name: flaresolverr
+    environment:
+      LOG_LEVEL: info
+    ports:
+      - 8191:8191
+    restart: unless-stopped
+    networks:
+      - default
+      - gateway
+
   jackett:
     image: ghcr.io/linuxserver/jackett
     container_name: jackett
