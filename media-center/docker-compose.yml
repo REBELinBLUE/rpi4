@@ -19,7 +19,7 @@ services:
   plex:
     image: ghcr.io/linuxserver/plex
     container_name: plex
-    network_mode: "host"
+    network_mode: host
     volumes:
       - /var/media/plex:/config
       - /media/Media:/media/NAS
@@ -39,6 +39,8 @@ services:
       PUID: "1000"
       PGID: "1000"
       TZ: Europe/London
+    #ports:
+    #  - 8989:8989
     restart: unless-stopped
     networks:
       - default
@@ -49,8 +51,8 @@ services:
     container_name: flaresolverr
     environment:
       LOG_LEVEL: info
-    ports:
-      - 8191:8191
+    #ports:
+    #  - 8191:8191
     restart: unless-stopped
     networks:
       - default
@@ -67,8 +69,8 @@ services:
     volumes:
       - /var/media/jackett:/config
       - /var/media/torrents:/downloads
-    ports:
-      - 9117:9117
+    #ports:
+    #  - 9117:9117
     restart: unless-stopped
     networks:
       - default
@@ -84,8 +86,8 @@ services:
       PUID: "1000"
       PGID: "1000"
       TZ: Europe/London
-    ports:
-      - 8181:8181
+    #ports:
+    #  - 8181:8181
     restart: unless-stopped
     networks:
       - default
@@ -103,7 +105,7 @@ services:
       - /var/media/torrents:/downloads
       - /var/media/watch:/watch
     ports:
-      - 9091:9091
+    #  - 9091:9091
       - 51413:51413
       - 51413:51413/udp
     restart: unless-stopped
