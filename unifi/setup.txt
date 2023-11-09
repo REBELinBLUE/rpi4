@@ -25,5 +25,6 @@ nano $HOME/.profile
 nano $HOME/.bashrc
 nano $HOME/.dircolors
 wget https://get.glennr.nl/unifi/install/install_latest/unifi-latest.sh
-chmod +x unifi-latest.sh
+wget https://get.glennr.nl/unifi/update/unifi-update.sh
+chmod +x unifi*.sh
 sudo ./unifi-latest.sh
