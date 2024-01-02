@@ -134,13 +134,13 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/fantic/list/bad-boys/
-      poster: https://theposterdb.com/api/assets/26832
+      poster: https://theposterdb.com/api/assets/38003
 
   Bad Neighbours:
     template:
       name: Series
       list: https://letterboxd.com/shaunb123/list/bad-neighbours/
-      poster: https://theposterdb.com/api/assets/4954
+      poster: https://theposterdb.com/api/assets/75010
 
   Benoit Blanc Mysteries:
     template:
@@ -243,7 +243,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/fantic/list/horrible-bosses/
-      poster: https://theposterdb.com/api/assets/23960
+      poster: https://theposterdb.com/api/assets/164794
 
   Hot Tub Time Machine:
     template:
@@ -410,7 +410,7 @@ collections:
   Pirates of the Caribbean:
     template:
       name: Series
-      list: https://letterboxd.com/lbjosh/list/pirates-of-the-caribbean/
+      list: https://letterboxd.com/darthwayne97/list/pirates-of-the-caribbean/
       poster: https://theposterdb.com/api/assets/9840
 
   Planet of the Apes:
@@ -423,7 +423,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/cultpopcult/list/police-academy/
-      poster: https://theposterdb.com/api/assets/23964
+      poster: https://theposterdb.com/api/assets/18586
 
   RED:
     template:
@@ -453,7 +453,7 @@ collections:
     template:
       name: Series
       list: https://letterboxd.com/kadirliva/list/shazam/
-      poster: https://theposterdb.com/api/assets/335893
+      poster: https://theposterdb.com/api/assets/370673
 
   Shrek:
     template:
@@ -587,7 +587,7 @@ collections:
   The Matrix:
     template:
       name: Series
-      list: https://letterboxd.com/mrmovieman_2007/list/matrix/
+      list: https://letterboxd.com/eyesack2007/list/matrix/
       poster: https://theposterdb.com/api/assets/12262
     sort_title: Matrix
 

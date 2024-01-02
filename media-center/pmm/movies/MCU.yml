@@ -31,7 +31,7 @@ collections:
   Marvel One-Shots:
     template:
       name: Series
-      list: https://letterboxd.com/bigmanjustin/list/mcu-one-shots/
+      list: https://letterboxd.com/meseret91/list/mcu-one-shot/
       poster: https://theposterdb.com/api/assets/139056
       sort_prefix: MCU
 
@@ -39,7 +39,7 @@ collections:
     template:
       name: Set
       collection: 422834
-      poster: https://theposterdb.com/api/assets/114046
+      poster: https://theposterdb.com/api/assets/295036
       sort_prefix: MCU
 
   Avengers:
@@ -88,12 +88,12 @@ collections:
     template:
       name: Set
       collection: 531241
-      poster: https://theposterdb.com/api/assets/114053
+      poster: https://theposterdb.com/api/assets/132628
       sort_prefix: MCU
 
   Thor:
     template:
       name: Set
       collection: 131296
-      poster: https://theposterdb.com/api/assets/114055
+      poster: https://theposterdb.com/api/assets/249712
       sort_prefix: MCU
