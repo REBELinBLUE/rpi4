@@ -30,6 +30,17 @@ services:
     networks:
       - gateway
 
+  dash:
+    image: mauricenino/dashdot:latest
+    privileged: true
+    volumes:
+      - /:/mnt/host:ro
+    ports:
+      - 3001:3001
+    restart: unless-stopped
+    networks:
+      - gateway
+
 networks:
   gateway:
     external: true
