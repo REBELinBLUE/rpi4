@@ -16,6 +16,20 @@ services:
     networks:
       - gateway
 
+  homarr:
+    container_name: homarr
+    image: ghcr.io/ajnart/homarr:latest
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /var/homarr/configs:/app/data/configs
+      - /var/homarr/icons:/app/public/icons
+      - /var/homarr/data:/data
+    ports:
+      - 7575:7575
+    restart: unless-stopped
+    networks:
+      - gateway
+
 networks:
   gateway:
     external: true
