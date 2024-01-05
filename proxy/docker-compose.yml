@@ -26,6 +26,8 @@ services:
       - /var/homarr/data:/data
     ports:
       - 7575:7575
+    environment:
+      - NODE_TLS_REJECT_UNAUTHORIZED=0
     restart: unless-stopped
     networks:
       - gateway
