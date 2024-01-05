@@ -34,6 +34,7 @@ services:
 
   dash:
     image: mauricenino/dashdot:latest
+    container_name: dash
     privileged: true
     volumes:
       - /:/mnt/host:ro
