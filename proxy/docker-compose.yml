@@ -16,33 +16,33 @@ services:
     networks:
       - gateway
 
-  homarr:
-    container_name: homarr
-    image: ghcr.io/ajnart/homarr:latest
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
-      - /var/homarr/configs:/app/data/configs
-      - /var/homarr/icons:/app/public/icons
-      - /var/homarr/data:/data
-    ports:
-      - 7575:7575
-    environment:
-      - NODE_TLS_REJECT_UNAUTHORIZED=0
-    restart: unless-stopped
-    networks:
-      - gateway
+  # homarr:
+  #   container_name: homarr
+  #   image: ghcr.io/ajnart/homarr:latest
+  #   volumes:
+  #     - /var/run/docker.sock:/var/run/docker.sock
+  #     - /var/homarr/configs:/app/data/configs
+  #     - /var/homarr/icons:/app/public/icons
+  #     - /var/homarr/data:/data
+  #   ports:
+  #     - 7575:7575
+  #   environment:
+  #     - NODE_TLS_REJECT_UNAUTHORIZED=0
+  #   restart: unless-stopped
+  #   networks:
+  #     - gateway
 
-  dash:
-    image: mauricenino/dashdot:latest
-    container_name: dash
-    privileged: true
-    volumes:
-      - /:/mnt/host:ro
-    ports:
-      - 3001:3001
-    restart: unless-stopped
-    networks:
-      - gateway
+  # dash:
+  #   image: mauricenino/dashdot:latest
+  #   container_name: dash
+  #   privileged: true
+  #   volumes:
+  #     - /:/mnt/host:ro
+  #   ports:
+  #     - 3001:3001
+  #   restart: unless-stopped
+  #   networks:
+  #     - gateway
 
 networks:
   gateway:
