@@ -18,9 +18,9 @@ echo "export QUOTING_STYLE=literal" >>  ~/.config/fish/config.fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
 mkdir -p ~/.config && touch ~/.config/starship.toml
 printf "[hostname]\nformat = \"[\$hostname](\$style) in \"" >  ~/.config/starship.toml
-curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v13.0.0/topgrade-v13.0.0-aarch64-unknown-linux-gnu.tar.gz
-tar zvxf topgrade-v13.0.0-aarch64-unknown-linux-gnu.tar.gz
-rm -f topgrade-v13.0.0-aarch64-unknown-linux-gnu.tar.gz
+curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v14.0.1/topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
+tar zvxf topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
+rm -f topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
 sudo mv topgrade /usr/local/bin
 mkdir /media/Backup
 echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      defaults    0       0" >> /etc/fstab
