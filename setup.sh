@@ -11,6 +11,7 @@ apt install -u apt-transport-https ca-certificates software-properties-common ma
 chsh -s /usr/bin/fish
 curl -fsSL https://starship.rs/install.sh | sh
 mkdir -p ~/.config/fish
+echo "eval (dircolors -c \$HOME/.dircolors | sed 's/>&\/dev\/null$//')" >> ~/.config/fish/config.fish
 echo "export QUOTING_STYLE=literal" >> ~/.config/fish/config.fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
 mkdir -p ~/.config && ln -s $HOME/rpi4/shell/starship.toml $HOME/.config/starship.toml
@@ -108,10 +109,7 @@ sudo hb-service install --user homebridge
 # Profile
 #
 
-rm -f $HOME/.bash_prompt $HOME/.profile $HOME/.bashrc $HOME/.dircolors
-ln -s $HOME/rpi4/shell/.bash_prompt $HOME/.bash_prompt
-ln -s $HOME/rpi4/shell/.profile $HOME/.profile
-ln -s $HOME/rpi4/shell/.bashrc $HOME/.bashrc
+rm -f $HOME/.dircolors
 ln -s $HOME/rpi4/shell/.dircolors $HOME/.dircolors
 
 # Create homebridge user, generate ssh-keygen, ssh to nas to add to known_hosts
