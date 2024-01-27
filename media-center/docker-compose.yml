@@ -35,6 +35,7 @@ services:
     volumes:
       - /var/media/sonarr:/config
       - /media/Media:/media/NAS
+      - /var/media/torrents:/downloads
     environment:
       PUID: "1000"
       PGID: "1000"
