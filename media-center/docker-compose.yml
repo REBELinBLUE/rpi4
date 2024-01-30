@@ -70,8 +70,8 @@ services:
     volumes:
       - /var/media/jackett:/config
       - /var/media/torrents:/downloads
-    ports:
-      - 9117:9117
+    # ports:
+    #   - 9117:9117
     restart: unless-stopped
     networks:
       - default
