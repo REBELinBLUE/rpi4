@@ -7,7 +7,7 @@ services:
       DISABLE_IPV6: 'true'
       # DB_SQLITE_FILE: "/data/database.sqlite"
     volumes:
-      - /var/nginx-proxy/data:/data
+      - /var/nginx:/data
       - /var/letsencrypt:/etc/letsencrypt
     ports:
       - 80:80
