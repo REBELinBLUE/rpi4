@@ -45,6 +45,8 @@ cleanup:
 backup:
 	rsync -ravz --delete --exclude="plex/" --exclude="torrents/" /var/media/ /media/Backup/rpi/
 	# rsync -ravz --delete /var/lib/homebridge/ /media/Backup/homebridge/
+	#rsync -ravz --delete /var/nginx-proxy/ /media/Backup/nginx-proxy/
+	#rsync -ravz --delete /var/letsencrypt/ /media/Backup/letsencrypt/
 	tar -vcz --exclude="./Cache" -f /tmp/plex-backup.tar.gz /var/media/plex
 	cp /tmp/plex-backup.tar.gz /media/Backup/
 	rm -f /tmp/plex-backup.tar.gz
