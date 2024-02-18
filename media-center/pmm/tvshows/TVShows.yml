@@ -22,7 +22,7 @@ collections:
     tvdb_show:
       - 73314   # Absolutely Fabulous
 
-  Luther Fabulous:
+  Luther:
     collection_mode: hide
     sync_mode: sync
     url_poster: https://theposterdb.com/api/assets/123970
