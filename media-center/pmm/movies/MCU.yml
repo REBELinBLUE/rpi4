@@ -97,3 +97,10 @@ collections:
       collection: 131296
       poster: https://theposterdb.com/api/assets/249712
       sort_prefix: MCU
+
+  The Marvels:
+    template:
+      name: Set
+      collection: 623911
+      poster: https://theposterdb.com/api/assets/429616
+      sort_prefix: MCU
