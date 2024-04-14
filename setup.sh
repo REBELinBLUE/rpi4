@@ -61,7 +61,7 @@ usermod -aG docker pi
 #
 
 apt install -y libffi-dev libssl-dev python3 python3-pip sqlite3
-pip3 install docker-compose
+#pip3 install docker-compose #FIXME
 
 #
 # Cronjobs for backing up data and updating

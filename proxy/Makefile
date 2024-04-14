@@ -8,16 +8,16 @@ RESET  := $(shell tput -Txterm sgr0)
 ## Starts the containers
 start:
 	docker network create --driver=bridge --attachable --internal=false gateway || true
-	docker-compose up -d --remove-orphans
+	docker compose up -d --remove-orphans
 
 ## Stops the containers
 stop:
-	docker-compose down
+	docker compose down
 
 ## Stops the containers, updates the images and then starts the containers again
 update:
-	docker-compose pull
-	docker-compose restart
+	docker compose pull
+	docker compose restart
 	docker image prune -a -f
 
 ## Prints this help
