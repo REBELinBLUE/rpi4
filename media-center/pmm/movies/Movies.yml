@@ -32,6 +32,12 @@ collections:
     url_poster: https://theposterdb.com/api/assets/177921
     tmdb_movie: 372411
 
+  Breaking Bad:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/243063
+    tmdb_movie: 559969
+
   Luther:
     collection_mode: hide
     sync_mode: sync

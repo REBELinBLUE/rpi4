@@ -22,6 +22,14 @@ collections:
     tvdb_show:
       - 73314   # Absolutely Fabulous
 
+  Breaking Bad:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/243063
+    tvdb_show:
+      - 81189   # Breaking Bad
+      - 273181  # Better Call Saul
+
   Luther:
     collection_mode: hide
     sync_mode: sync
