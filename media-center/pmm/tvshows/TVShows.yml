@@ -30,6 +30,14 @@ collections:
       - 81189   # Breaking Bad
       - 273181  # Better Call Saul
 
+  Doctor Who:
+    collection_mode: hide
+    sync_mode: sync
+    url_poster: https://theposterdb.com/api/assets/67329
+    tvdb_show:
+      - 78804   # Doctor Who (2005)
+      - 449991  # Doctor Who (2023)
+
   Luther:
     collection_mode: hide
     sync_mode: sync
