@@ -1,7 +1,7 @@
 services:
-  plex-meta-manager:
-    image: meisnate12/plex-meta-manager
-    container_name: plex-meta-manager
+  kometa:
+    image: kometateam/kometa
+    container_name: kometa
     environment:
       TZ: Europe/London
       #PMM_RUN: "true"
@@ -11,7 +11,7 @@ services:
     volumes:
       - ./pmm/movies:/config/movies
       - ./pmm/tvshows:/config/tvshows
-      - /var/media/plex-meta-manager:/config
+      - /var/media/kometa:/config
     restart: unless-stopped
 
   plex:
