@@ -4,10 +4,10 @@ services:
     container_name: kometa
     environment:
       TZ: Europe/London
-      #PMM_RUN: "true"
-      #PMM_TEST: "true"
-      #PMM_COLLECTIONS: "true"
-      #PMM_OVERLAYS: "true"
+      #KOMETA_RUN: "true"
+      #KOMETA_TEST: "true"
+      #KOMETA_COLLECTIONS: "true"
+      #KOMETA_OVERLAYS: "true"
     volumes:
       - ./pmm/movies:/config/movies
       - ./pmm/tvshows:/config/tvshows
