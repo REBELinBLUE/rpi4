@@ -209,6 +209,12 @@ collections:
       list: https://letterboxd.com/reelstonerviews/list/die-hard/
       poster: https://theposterdb.com/api/assets/35982
 
+  Dune:
+    template:
+      name: Series
+      list: https://letterboxd.com/fantic/list/dune/
+      poster: https://theposterdb.com/api/assets/356988
+
   Eastrail 117 Trilogy:
     template:
       name: Series
