@@ -86,7 +86,7 @@ sed -i 's/^UsePAM yes/UsePAM no/g' /etc/ssh/sshd_config
 # NodeJS
 apt install -y gnupg
 mkdir -p /etc/apt/keyrings
-echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_18.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
+echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_20.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
 apt update
 apt install -y nodejs gcc g++ python net-tools 
 
@@ -100,7 +100,7 @@ apt install -y wakeonlan
 sudo git config --global url."https://github.com/".insteadOf git@github.com:
 sudo git config --global url."https://".insteadOf git://
 sudo npm install --location=global --unsafe-perm homebridge homebridge-config-ui-x
-sudo npm install --location=global homebridge-pihole homebridge-deebotecovacs homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio homebridge-broadlink-rm-pro hap-nodejs
+sudo npm install --location=global homebridge-deebotecovacs homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio homebridge-broadlink-rm-pro hap-nodejs
 sudo hb-service install --user homebridge
 
 # edit homebridge-sony-audio/dist/discoverer.js, add explicitSocketBind: true to node_ssdp_1.Client()
