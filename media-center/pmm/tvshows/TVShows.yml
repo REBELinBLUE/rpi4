@@ -135,3 +135,10 @@ collections:
       - 116651  # Charlie Brooker's Gameswipe
       - 225251  # How TV Ruined Your Life
       - 265369  # Charlie Brooker's Weekly Wipe
+
+  The Boys:
+    collection_mode: hide_items
+    url_poster: https://theposterdb.com/api/assets/486938
+    tvdb_show:
+      - 355567   # The Boys
+      - 417909   # Gen V

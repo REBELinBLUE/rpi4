@@ -230,7 +230,7 @@ collections:
   Ghostbusters:
     template:
       name: Series
-      list: https://letterboxd.com/pete909/list/ghostbusters/
+      list: https://letterboxd.com/adsson/list/ghostbusters/
       poster: https://theposterdb.com/api/assets/203163
 
   Gremlins:
