@@ -27,24 +27,6 @@ services:
       VERSION: latest
     restart: unless-stopped
 
-  prowlarr:
-    image: ghcr.io/linuxserver/prowlarr
-    container_name: prowlarr
-    volumes:
-      - /var/media/prowlarr:/config
-      # - /media/Media:/media/NAS
-      # - /var/media/torrents:/downloads
-    environment:
-      PUID: "1000"
-      PGID: "1000"
-      TZ: Europe/London
-    ports:
-     - 9696:9696
-    restart: unless-stopped
-    networks:
-      - default
-      - gateway
-
   sonarr:
     image: ghcr.io/linuxserver/sonarr
     container_name: sonarr
