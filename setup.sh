@@ -7,7 +7,7 @@ fi
 
 apt update
 apt upgrade -y
-apt install -u apt-transport-https ca-certificates software-properties-common make fish autofs
+apt install -u apt-transport-https ca-certificates software-properties-common make fish
 chsh -s /usr/bin/fish
 curl -fsSL https://starship.rs/install.sh | sh
 mkdir -p ~/.config/fish
@@ -34,19 +34,20 @@ sudo mv topgrade /usr/local/bin
 #
 
 mkdir /media/Media
-sudo echo "192.168.115.136:/mnt/md0/media /media/Media  nfs      defaults    0       0" >> /etc/fstab
+sudo echo "192.168.115.136:/mnt/md0/media /media/Media  nfs4      noauto,x-systemd.automount,x-systemd.mount-timeout=10,x-systemd.idle-timeout=1min,retrans=1,retry=0,noatime,nodiratime,_netdev    0       0" >> /etc/fstab
 mount /media/Media
 
 mkdir /media/Backup
-echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      defaults    0       0" >> /etc/fstab
+echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs4      noauto,x-systemd.automount,x-systemd.mount-timeout=10,x-systemd.idle-timeout=1min,retrans=1,retry=0,noatime,nodiratime,_netdev    0       0" >> /etc/fstab
 mount /media/Backup
 
-echo "/media  /etc/auto.nfsdb  --timeout=180" >> /etc/auto.master
-echo "Media  -fstype=nfs,rw,soft,intr  192.168.115.136:/mnt/md0/media" >> /etc/auto.nfsdb
-echo "Backup  -fstype=nfs,rw,soft,intr  192.168.115.136:/mnt/md0/backup" >> /etc/auto.nfsdb
+# echo "/media  /etc/auto.nfsdb  --timeout=180" >> /etc/auto.master
+# echo "Media  -fstype=nfs,rw,soft  192.168.115.136:/mnt/md0/media" >> /etc/auto.nfsdb
+# echo "Backup  -fstype=nfs,rw,soft  192.168.115.136:/mnt/md0/backup" >> /etc/auto.nfsdb
 
-sudo /etc/init.d/autofs start
-sudo systemctl enable autofs.service
+
+# sudo /etc/init.d/autofs start
+# sudo systemctl enable autofs.service
 
 mkdir -p /var/media/{plex,sonarr,tautulli,jackett,transmission,torrents,watch}
 
