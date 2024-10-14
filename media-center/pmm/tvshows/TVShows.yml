@@ -57,6 +57,8 @@ collections:
       - 368612  # Ms. Marvel
       - 368613  # She-Hulk: Attorney at Law
       - 393203  # Secret Invasion
+      - 412431  # Echo
+      - 412429  # Agatha All Along
 
   Spooks:
     collection_mode: hide
