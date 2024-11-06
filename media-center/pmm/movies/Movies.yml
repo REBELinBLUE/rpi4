@@ -645,7 +645,7 @@ collections:
   Wolverine:
     template:
       name: Series
-      list: https://letterboxd.com/fantic/list/wolverine/
+      list: https://letterboxd.com/djbossman/list/wolverine/
       poster: https://theposterdb.com/api/assets/152048
     sort_title: X-Men Wolverine
 
