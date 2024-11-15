@@ -101,7 +101,7 @@ apt install -y wakeonlan
 sudo git config --global url."https://github.com/".insteadOf git@github.com:
 sudo git config --global url."https://".insteadOf git://
 sudo npm install --location=global --unsafe-perm homebridge homebridge-config-ui-x
-sudo npm install --location=global homebridge-deebotecovacs homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio homebridge-broadlink-rm-pro hap-nodejs
+sudo npm install --location=global homebridge-deebot homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio homebridge-broadlink-rm-pro hap-nodejs
 sudo hb-service install --user homebridge
 
 # edit homebridge-sony-audio/dist/discoverer.js, add explicitSocketBind: true to node_ssdp_1.Client()
