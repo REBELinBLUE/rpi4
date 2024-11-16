@@ -1,6 +1,6 @@
 services:
   homebridge:
-    image: homebridge/homebridge
+    image: homebridge/homebridge:2024-01-08
     container_name: homebridge
     network_mode: host
     environment:
