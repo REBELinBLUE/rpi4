@@ -6,7 +6,7 @@ services:
     environment:
       TZ: Europe/London
     volumes:
-      - ./volumes/homebridge:/homebridge
+      - /var/homebridge:/homebridge
     restart: unless-stopped
     logging:
       driver: json-file
