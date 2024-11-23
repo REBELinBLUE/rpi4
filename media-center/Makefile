@@ -44,7 +44,7 @@ cleanup:
 ## Backup the data to the NAS
 backup:
 	rsync -ravz --delete --exclude="plex/" --exclude="torrents/" /var/media/ /media/Backup/rpi/
-	# rsync -ravz --delete /var/lib/homebridge/ /media/Backup/homebridge/
+	# rsync -ravz --delete /var/homebridge/ /media/Backup/homebridge/
 	#rsync -ravz --delete /var/nginx/ /media/Backup/nginx/
 	#rsync -ravz --delete /var/letsencrypt/ /media/Backup/letsencrypt/
 	tar -vcz --exclude="./Cache" -f /tmp/plex-backup.tar.gz /var/media/plex

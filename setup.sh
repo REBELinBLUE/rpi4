@@ -84,26 +84,6 @@ sed -i 's/^UsePAM yes/UsePAM no/g' /etc/ssh/sshd_config
 # Homebridge
 #
 
-# NodeJS
-apt install -y gnupg
-mkdir -p /etc/apt/keyrings
-echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_20.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
-apt update
-apt install -y nodejs gcc g++ python net-tools 
-
-# Needed for Ecovac
-apt install -y build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
-
-# Needd to wake NAS
-apt install -y wakeonlan
-
-# Install Homebridge
-sudo git config --global url."https://github.com/".insteadOf git@github.com:
-sudo git config --global url."https://".insteadOf git://
-sudo npm install --location=global --unsafe-perm homebridge homebridge-config-ui-x
-sudo npm install --location=global homebridge-deebot homebridge-webos-tv homebridge-cmdswitch2 homebridge-sony-audio homebridge-broadlink-rm-pro hap-nodejs
-sudo hb-service install --user homebridge
-
 # edit homebridge-sony-audio/dist/discoverer.js, add explicitSocketBind: true to node_ssdp_1.Client()
 
 #
@@ -115,5 +95,5 @@ ln -s $HOME/rpi4/shell/.dircolors $HOME/.dircolors
 
 # Create homebridge user, generate ssh-keygen, ssh to nas to add to known_hosts
 # Add homebridge user on nas, set authorized_keys, edit /etc/ssh/sshd_config and add to AllowedUsers
-# Add to /etc/sudoers 
+# Add to /etc/sudoers
 # homebridge ALL=(ALL) NOPASSWD: /sbin/poweroff, /sbin/reboot, /sbin/shutdown
