@@ -94,6 +94,6 @@ rm -f $HOME/.dircolors
 ln -s $HOME/rpi4/shell/.dircolors $HOME/.dircolors
 
 # Create homebridge user, generate ssh-keygen, ssh to nas to add to known_hosts
-# Add homebridge user on nas, set authorized_keys, edit /etc/ssh/sshd_config and add to AllowedUsers
+# Add homebridge user on nas, set authorized_keys, edit /etc/ssh/sshd_config and add to AllowUsers
 # Add to /etc/sudoers
 # homebridge ALL=(ALL) NOPASSWD: /sbin/poweroff, /sbin/reboot, /sbin/shutdown
