@@ -61,7 +61,7 @@ usermod -aG docker pi
 # Docker compose
 #
 
-apt install -y libffi-dev libssl-dev python3 python3-pip sqlite3
+#apt install -y libffi-dev libssl-dev python3 python3-pip sqlite3
 #pip3 install docker-compose #FIXME
 
 #

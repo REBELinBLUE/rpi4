@@ -1,32 +1,32 @@
-services:
-  homebridge:
-    image: homebridge/homebridge:latest
-    container_name: homebridge
-    network_mode: host
-    environment:
-      TZ: Europe/London
-    volumes:
-      - /var/homebridge:/homebridge
-    restart: unless-stopped
-    logging:
-      driver: json-file
-      options:
-        max-size: '10m'
-        max-file: '1'
-    # healthcheck:
-    #   test: curl --fail localhost:8581 || exit 1
-    #   interval: 60s
-    #   retries: 5
-    #   start_period: 300s
-    #   timeout: 2s
+# services:
+#   homebridge:
+#     image: homebridge/homebridge:latest
+#     container_name: homebridge
+#     network_mode: host
+#     environment:
+#       TZ: Europe/London
+#     volumes:
+#       - /var/homebridge:/homebridge
+#     restart: unless-stopped
+#     logging:
+#       driver: json-file
+#       options:
+#         max-size: '10m'
+#         max-file: '1'
+#     # healthcheck:
+#     #   test: curl --fail localhost:8581 || exit 1
+#     #   interval: 60s
+#     #   retries: 5
+#     #   start_period: 300s
+#     #   timeout: 2s
 
-  # tado_aa:
-  #   restart: always
-  #   container_name: tado_aa
-  #   image: saschabrockel/tado_aa:latest
-  #   env_file: .env
-  #   # environment:
-  #   #   - USERNAME=YOURUSERNAME
-  #   #   - PASSWORD=YOURPASSWORD
-  #   #   - GEOFENCING=True
-  #   #   - OPENWINDOWDETECTION=True
+#   # tado_aa:
+#   #   restart: always
+#   #   container_name: tado_aa
+#   #   image: saschabrockel/tado_aa:latest
+#   #   env_file: .env
+#   #   # environment:
+#   #   #   - USERNAME=YOURUSERNAME
+#   #   #   - PASSWORD=YOURPASSWORD
+#   #   #   - GEOFENCING=True
+#   #   #   - OPENWINDOWDETECTION=True

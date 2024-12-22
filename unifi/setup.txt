@@ -17,7 +17,7 @@ echo "fish_add_path -p ~/.local/bin" >  ~/.config/fish/config.fish
 echo "export QUOTING_STYLE=literal" >>  ~/.config/fish/config.fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
 mkdir -p ~/.config && touch ~/.config/starship.toml
-printf "[hostname]\nformat = \"[\$hostname](\$style) in \"" >  ~/.config/starship.toml
+printf "[hostname]\nformat = \"[\$hostname](\$style) in \"\n\n[username]\nformat = \"[\$user](\$style) on \"" >  ~/.config/starship.toml
 curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v14.0.1/topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
 tar zvxf topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
 rm -f topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
@@ -32,5 +32,8 @@ nano $HOME/.bashrc
 nano $HOME/.dircolors
 wget https://get.glennr.nl/unifi/install/install_latest/unifi-latest.sh
 wget https://get.glennr.nl/unifi/update/unifi-update.sh
+wget https://get.glennr.nl/unifi/extra/unifi-easy-encrypt.sh
 chmod +x unifi*.sh
 sudo ./unifi-latest.sh
+nano ~/linode.ini
+bash unifi-easy-encrypt.sh --email letsencrypt@stephen.rebelinblue.com -fqdn controller.home.rebelinblue.com --dns-challenge  --dns-provider linode --dns-provider-credentials ~/linode.ini --dns-linode-propagation-seconds 300
