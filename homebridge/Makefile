@@ -19,6 +19,10 @@ update:
 	docker compose restart
 	docker image prune -a -f
 
+## Backup the data to the NAS
+backup:
+	rsync -ravz --delete /var/lib/homebridge/ /media/Backup/homebridge/
+
 ## Prints this help
 help:
 	@echo "\nUsage: make ${YELLOW}<target>${RESET}\n\nThe following targets are available:\n";

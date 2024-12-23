@@ -20,6 +20,12 @@ update:
 	docker compose restart
 	docker image prune -a -f
 
+## Backup the data to the NAS
+backup:
+	rsync -ravz --delete /var/nginx/ /media/Backup/nginx/
+	rsync -ravz --delete /var/letsencrypt/ /media/Backup/letsencrypt/
+	rsync -ravz --delete /var/heimdall /media/Backup/heimdall/
+
 ## Prints this help
 help:
 	@echo "\nUsage: make ${YELLOW}<target>${RESET}\n\nThe following targets are available:\n";
