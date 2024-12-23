@@ -1,39 +1,39 @@
-    1  sudo apt update
-    2  curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v14.0.1/topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
-    3  tar zvxf topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
-    4  rm -f topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
-    5  sudo mv topgrade /usr/local/bin
-    6  sudo topgrade
-    7  topgrade
+sudo apt update
+curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v14.0.1/topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
+tar zvxf topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
+rm -f topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
+sudo mv topgrade /usr/local/bin
+sudo topgrade
+topgrade
     
+sudo apt install fish
+chsh -s /usr/bin/fish
+sudo chown -R pi:pi .config
+mkdir -p ~/.config/fish
+curl -fsSL https://starship.rs/install.sh | sh
+echo "fish_add_path -p ~/.local/bin" >  ~/.config/fish/config.fish
+echo "export QUOTING_STYLE=literal" >>  ~/.config/fish/config.fish
+echo "eval (dircolors -c \$HOME/.dircolors | sed 's/>&\/dev\/null$//')" >> ~/.config/fish/config.fish
+echo "starship init fish | source" >>  ~/.config/fish/config.fish
+nano .dircolors
+mkdir -p ~/.config && touch ~/.config/starship.toml
+printf "[hostname]\nformat = \"[\$hostname](\$style) in \"\n\n[username]\nformat = \"[\$user](\$style) on \"" >  ~/.config/starship.toml
 
-   16  sudo apt install fish
-   17  chsh -s /usr/bin/fish
-   26  sudo chown -R pi:pi .config
-   27  mkdir -p ~/.config/fish
-   28  curl -fsSL https://starship.rs/install.sh | sh
-   29  echo "fish_add_path -p ~/.local/bin" >  ~/.config/fish/config.fish
-   30  echo "export QUOTING_STYLE=literal" >>  ~/.config/fish/config.fish
-   echo "eval (dircolors -c \$HOME/.dircolors | sed 's/>&\/dev\/null$//')" >> ~/.config/fish/config.fish
+sudo apt install python3 python3-venv libaugeas0
+sudo apt-get remove certbot
+sudo python3 -m venv /opt/certbot/
+sudo apt autoremove
+sudo /opt/certbot/bin/pip install --upgrade pip
+sudo /opt/certbot/bin/pip install certbot certbot-dns-linode
+sudo ln -s /opt/certbot/bin/certbot /usr/bin/certbot
 
-   31  echo "starship init fish | source" >>  ~/.config/fish/config.fish
-   32  nano ~/.config/fish/config.fish
-   33  nano .dircolors
-   34  mkdir -p ~/.config && touch ~/.config/starship.toml
-   35  printf "[hostname]\nformat = \"[\$hostname](\$style) in \"\n\n[username]\nformat = \"[\$user](\$style) on \"" >  ~/.config/starship.toml
+sudo mkdir -p /var/letsencrypt/credentials/
+sudo nano /var/letsencrypt/credentials/linode.ini
+sudo certbot certonly --email letsencrypt@stephen.rebelinblue.com --agree-tos --non-interactive --dns-linode --dns-linode-credentials /var/letsencrypt/credentials/linode.ini --dns-linode-propagation-seconds 300 -d homebridge.home.rebelinblue.com
+sudo nano /etc/nginx/sites-enabled/homebridge.local
+sudo service nginx restart
 
-
-   45  sudo apt install python3 python3-venv libaugeas0
-   46  sudo apt-get remove certbot
-   47  sudo python3 -m venv /opt/certbot/
-   48  sudo apt autoremove
-   50  sudo /opt/certbot/bin/pip install --upgrade pip
-   51  sudo /opt/certbot/bin/pip install certbot certbot-dns-linode
-   52  sudo ln -s /opt/certbot/bin/certbot /usr/bin/certbot
-
-   61  sudo mkdir -p /var/letsencrypt/credentials/
-   62  sudo nano /var/letsencrypt/credentials/linode.ini
-   63  sudo certbot certonly   --email letsencrypt@stephen.rebelinblue.com   --agree-tos   --non-interactive   --dns-linode   --dns-linode-credentials /var/letsencrypt/credentials/linode.ini   --dns-linode-propagation-seconds 300   -d homebridge.home.rebelinblue.com
-   64  sudo nano /etc/nginx/sites-enabled/homebridge.local
-   65  sudo service nginx restart
-   
+mkdir /media/Backup
+echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      noauto,x-systemd.automount,x-systemd.mount-timeout=10,x-systemd.idle-timeout=1min,retrans=1,retry=0,noatime,nodiratime,_netdev    0       0" >> /etc/fstab
+sudo systemctl daemon-reload
+mount /media/Backup

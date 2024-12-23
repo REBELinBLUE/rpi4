@@ -11,6 +11,7 @@ apt install -u apt-transport-https ca-certificates software-properties-common ma
 chsh -s /usr/bin/fish
 curl -fsSL https://starship.rs/install.sh | sh
 mkdir -p ~/.config/fish
+echo "fish_add_path -p ~/.local/bin" >  ~/.config/fish/config.fish
 echo "eval (dircolors -c \$HOME/.dircolors | sed 's/>&\/dev\/null$//')" >> ~/.config/fish/config.fish
 echo "export QUOTING_STYLE=literal" >> ~/.config/fish/config.fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
@@ -33,21 +34,13 @@ sudo mv topgrade /usr/local/bin
 # Mounts and directories
 #
 
-mkdir /media/Media
-sudo echo "192.168.115.136:/mnt/md0/media /media/Media  nfs4      noauto,x-systemd.automount,x-systemd.mount-timeout=10,x-systemd.idle-timeout=1min,retrans=1,retry=0,noatime,nodiratime,_netdev    0       0" >> /etc/fstab
-mount /media/Media
+mkdir /media/{Media,Backup}
 
-mkdir /media/Backup
+echo "192.168.115.136:/mnt/md0/media /media/Media  nfs4      noauto,x-systemd.automount,x-systemd.mount-timeout=10,x-systemd.idle-timeout=1min,retrans=1,retry=0,noatime,nodiratime,_netdev    0       0" >> /etc/fstab
 echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs4      noauto,x-systemd.automount,x-systemd.mount-timeout=10,x-systemd.idle-timeout=1min,retrans=1,retry=0,noatime,nodiratime,_netdev    0       0" >> /etc/fstab
-mount /media/Backup
+systemctl daemon-reload
 
-# echo "/media  /etc/auto.nfsdb  --timeout=180" >> /etc/auto.master
-# echo "Media  -fstype=nfs,rw,soft  192.168.115.136:/mnt/md0/media" >> /etc/auto.nfsdb
-# echo "Backup  -fstype=nfs,rw,soft  192.168.115.136:/mnt/md0/backup" >> /etc/auto.nfsdb
-
-
-# sudo /etc/init.d/autofs start
-# sudo systemctl enable autofs.service
+mount /media/{Media,Backup}
 
 mkdir -p /var/media/{plex,sonarr,tautulli,jackett,transmission,torrents,watch}
 
