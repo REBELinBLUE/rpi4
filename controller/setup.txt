@@ -24,6 +24,7 @@ rm -f topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
 sudo mv topgrade /usr/local/bin
 mkdir /media/Backup
 echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      defaults    0       0" >> /etc/fstab
+systemctl daemon-reload
 mount /media/Backup
 rm -f $HOME/.bash_prompt $HOME/.profile $HOME/.bashrc $HOME/.dircolors
 nano $HOME/.bash_prompt
