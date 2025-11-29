@@ -1,14 +1,13 @@
 mkdir ~/.ssh
 nano ~/.ssh/authorized_keys
 sudo snap list
-sudo snap remove lxd && sudo snap remove core22 && sudo snap remove snapd
+sudo snap remove snapd
 sudo apt purge snapd
-sudo apt remove ubuntu-advantage-tools
 sudo apt autoremove
 sudo mv /etc/apt/apt.conf.d/20apt-esm-hook.conf /etc/apt/apt.conf.d/20apt-esm-hook.conf.disabled
 sudo apt update
 sudo apt upgrade -y
-sudo apt install -y apt-transport-https autofs ca-certificates wget software-properties-common make fish haveged
+sudo apt install -y apt-transport-https ntpsec-ntpdate autofs ca-certificates wget software-properties-common make fish haveged
 sudo apt autoremove
 chsh -s /usr/bin/fish
 mkdir -p ~/.config/fish
@@ -26,10 +25,6 @@ mkdir /media/Backup
 echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      defaults    0       0" >> /etc/fstab
 systemctl daemon-reload
 mount /media/Backup
-rm -f $HOME/.bash_prompt $HOME/.profile $HOME/.bashrc $HOME/.dircolors
-nano $HOME/.bash_prompt
-nano $HOME/.profile
-nano $HOME/.bashrc
 nano $HOME/.dircolors
 wget https://get.glennr.nl/unifi/install/install_latest/unifi-latest.sh
 wget https://get.glennr.nl/unifi/update/unifi-update.sh
@@ -37,4 +32,4 @@ wget https://get.glennr.nl/unifi/extra/unifi-easy-encrypt.sh
 chmod +x unifi*.sh
 sudo ./unifi-latest.sh
 nano ~/linode.ini
-bash unifi-easy-encrypt.sh --email letsencrypt@stephen.rebelinblue.com -fqdn controller.home.rebelinblue.com --dns-challenge  --dns-provider linode --dns-provider-credentials ~/linode.ini --dns-linode-propagation-seconds 300
+bash unifi-easy-encrypt.sh --email letsencrypt@stephen.rebelinblue.com --fqdn controller.home.rebelinblue.com --dns-challenge --dns-provider linode --dns-provider-credentials ~/linode.ini --dns-linode-propagation-seconds 300 --server-ip 192.168.1.121
