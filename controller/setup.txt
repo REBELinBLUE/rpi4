@@ -9,6 +9,10 @@ sudo apt update
 sudo apt upgrade -y
 sudo apt install -y apt-transport-https ntpsec-ntpdate autofs ca-certificates wget software-properties-common make fish haveged
 sudo apt autoremove
+sudo ntpdate ntp.ubuntu.com
+sudo apt-mark auto chrony
+sudo apt install systemd-timesyncd
+ sudo timedatectl set-ntp true
 chsh -s /usr/bin/fish
 mkdir -p ~/.config/fish
 curl -fsSL https://starship.rs/install.sh | sh
