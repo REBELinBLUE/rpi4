@@ -2,7 +2,7 @@
 
 repository:
   name: rpi4
-  description: Configuration files for my RPI4
+  description: Configuration files for my Raspberry Pis
 
   private: false
   archived: false
