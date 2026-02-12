@@ -31,6 +31,7 @@ systemctl daemon-reload
 mount /media/Backup
 nano $HOME/.dircolors
 wget https://get.glennr.nl/unifi/install/install_latest/unifi-latest.sh
+wget https://get.glennr.nl/unifi/install/unifi-os-server-5.0.6.sh
 wget https://get.glennr.nl/unifi/update/unifi-update.sh
 wget https://get.glennr.nl/unifi/extra/unifi-easy-encrypt.sh
 chmod +x unifi*.sh
