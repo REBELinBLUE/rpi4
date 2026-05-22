@@ -16,15 +16,18 @@ sudo apt install systemd-timesyncd
 chsh -s /usr/bin/fish
 mkdir -p ~/.config/fish
 curl -fsSL https://starship.rs/install.sh | sh
-echo "fish_add_path -p ~/.local/bin" >  ~/.config/fish/config.fish
+echo "set -U fish_greeting \"\"" >> ~/.config/fish/config.fish
+echo "fish_add_path \$HOME/.local/bin" >> ~/.config/fish/config.fish
 echo "export QUOTING_STYLE=literal" >>  ~/.config/fish/config.fish
 echo "starship init fish | source" >>  ~/.config/fish/config.fish
+# motd stuff
 mkdir -p ~/.config && touch ~/.config/starship.toml
 printf "[hostname]\nformat = \"[\$hostname](\$style) in \"\n\n[username]\nformat = \"[\$user](\$style) on \"" >  ~/.config/starship.toml
 curl -LJO https://github.com/topgrade-rs/topgrade/releases/download/v14.0.1/topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
 tar zvxf topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
 rm -f topgrade-v14.0.1-aarch64-unknown-linux-musl.tar.gz
-sudo mv topgrade /usr/local/bin
+mkdir -p ~/.local/bin/
+mv topgrade ~/.local/bin
 mkdir /media/Backup
 echo "192.168.115.136:/mnt/md0/backup /media/Backup  nfs      defaults    0       0" >> /etc/fstab
 systemctl daemon-reload
